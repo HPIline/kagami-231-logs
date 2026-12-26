@@ -1,0 +1,111 @@
+
+=== R-DI: ReSTIR DI on 1000* | val=sync | elapsed=11.8s ===
+[doctest] doctest version is "2.5.3"
+[doctest] run with "--help" for options
+===============================================================================
+G:\kagami\tests\renderer\renderer_restir_test.cpp(83):
+TEST CASE:  R-DI: ReSTIR DI on 1000 emissive triangles against the reference
+
+G:\kagami\tests\renderer\renderer_restir_test.cpp(125): MESSAGE: R-DI emissive triangles: mean luminance error 0.000969826, p95 0.066586, mean FLIP 0.0120804
+
+===============================================================================
+[doctest] test cases:   1 |   1 passed | 0 failed | 224 skipped
+[doctest] assertions: 165 | 165 passed | 0 failed |
+[doctest] Status: SUCCESS!
+[92208.624] info  vulkan loader: Layer "VK_LAYER_EOS_Overlay" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92208.624] info  vulkan loader: Layer "VK_LAYER_VALVE_steam_overlay" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92208.624] info  vulkan loader: Layer "VK_LAYER_VALVE_steam_fossilize" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92208.625] info  vulkan loader: Layer "VK_LAYER_GAMEPP" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92209.153] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+[92209.195] info  vulkan loader: Layer "VK_LAYER_EOS_Overlay" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92209.195] info  vulkan loader: Layer "VK_LAYER_VALVE_steam_overlay" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92209.196] info  vulkan loader: Layer "VK_LAYER_VALVE_steam_fossilize" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92209.196] info  vulkan loader: Layer "VK_LAYER_GAMEPP" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92209.718] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+exit= | val_lines=0 | [doctest] test cases:   1 |   1 passed | 0 failed | 224 skipped | [doctest] assertions: 165 | 165 passed | 0 failed | | [doctest] Status: SUCCESS!
+=== M6 subsurface gate* | val=sync | elapsed=5.3s ===
+[doctest] doctest version is "2.5.3"
+[doctest] run with "--help" for options
+===============================================================================
+G:\kagami\tests\renderer\renderer_subsurface_test.cpp(41):
+TEST CASE:  M6 subsurface gate: a thin slab lit from behind and from the front
+
+G:\kagami\tests\renderer\renderer_subsurface_test.cpp(89): MESSAGE: sun behind: reference 1.26068, real time 1.25811, Lambert 0.0147818
+  logged: view.name := behind
+
+G:\kagami\tests\renderer\renderer_subsurface_test.cpp(89): MESSAGE: sun front: reference 1.90585, real time 1.85529, Lambert 1.89096
+  logged: view.name := front
+
+===============================================================================
+[doctest] test cases: 1 | 1 passed | 0 failed | 224 skipped
+[doctest] assertions: 4 | 4 passed | 0 failed |
+[doctest] Status: SUCCESS!
+[92220.453] info  vulkan loader: Layer "VK_LAYER_EOS_Overlay" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92220.453] info  vulkan loader: Layer "VK_LAYER_VALVE_steam_overlay" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92220.453] info  vulkan loader: Layer "VK_LAYER_VALVE_steam_fossilize" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92220.454] info  vulkan loader: Layer "VK_LAYER_GAMEPP" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92220.982] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+[92221.025] info  vulkan loader: Layer "VK_LAYER_EOS_Overlay" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92221.025] info  vulkan loader: Layer "VK_LAYER_VALVE_steam_overlay" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92221.025] info  vulkan loader: Layer "VK_LAYER_VALVE_steam_fossilize" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92221.025] info  vulkan loader: Layer "VK_LAYER_GAMEPP" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92221.549] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+exit= | val_lines=0 | [doctest] test cases: 1 | 1 passed | 0 failed | 224 skipped | [doctest] assertions: 4 | 4 passed | 0 failed | | [doctest] Status: SUCCESS!
+=== M6 translucency shadow* | val=sync | elapsed=7s ===
+[doctest] doctest version is "2.5.3"
+[doctest] run with "--help" for options
+===============================================================================
+G:\kagami\tests\renderer\renderer_translucency_test.cpp(376):
+TEST CASE:  M6 translucency shadow: real-time direct light through glass matches the reference
+
+G:\kagami\tests\renderer\renderer_translucency_test.cpp(384): MESSAGE: open wall 1.08255, through the slab: reference 0.541405, real-time 0.540607
+
+===============================================================================
+[doctest] test cases:  1 |  1 passed | 0 failed | 224 skipped
+[doctest] assertions: 39 | 39 passed | 0 failed |
+[doctest] Status: SUCCESS!
+[92225.717] info  vulkan loader: Layer "VK_LAYER_EOS_Overlay" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92225.717] info  vulkan loader: Layer "VK_LAYER_VALVE_steam_overlay" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92225.718] info  vulkan loader: Layer "VK_LAYER_VALVE_steam_fossilize" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92225.718] info  vulkan loader: Layer "VK_LAYER_GAMEPP" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92226.240] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+[92226.280] info  vulkan loader: Layer "VK_LAYER_EOS_Overlay" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92226.280] info  vulkan loader: Layer "VK_LAYER_VALVE_steam_overlay" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92226.281] info  vulkan loader: Layer "VK_LAYER_VALVE_steam_fossilize" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92226.281] info  vulkan loader: Layer "VK_LAYER_GAMEPP" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92226.798] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+[92228.375] info  vulkan loader: Layer "VK_LAYER_EOS_Overlay" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92228.375] info  vulkan loader: Layer "VK_LAYER_VALVE_steam_overlay" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92228.376] info  vulkan loader: Layer "VK_LAYER_VALVE_steam_fossilize" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92228.376] info  vulkan loader: Layer "VK_LAYER_GAMEPP" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92228.898] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+[92230.480] info  vulkan loader: Layer "VK_LAYER_EOS_Overlay" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92230.481] info  vulkan loader: Layer "VK_LAYER_VALVE_steam_overlay" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92230.481] info  vulkan loader: Layer "VK_LAYER_VALVE_steam_fossilize" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92230.481] info  vulkan loader: Layer "VK_LAYER_GAMEPP" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92231.042] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+exit= | val_lines=0 | [doctest] test cases:  1 |  1 passed | 0 failed | 224 skipped | [doctest] assertions: 39 | 39 passed | 0 failed | | [doctest] Status: SUCCESS!
+=== a brow shows through* | val=sync | elapsed=2.5s ===
+[doctest] doctest version is "2.5.3"
+[doctest] run with "--help" for options
+===============================================================================
+G:\kagami\tests\renderer\renderer_toon_through_hair_test.cpp(72):
+TEST CASE:  a brow shows through the toon hair in front of it with its own shape and color
+
+G:\kagami\tests\renderer\renderer_toon_through_hair_test.cpp(87): MESSAGE: area 300 of 293.658 pixels
+
+===============================================================================
+[doctest] test cases: 1 | 1 passed | 0 failed | 224 skipped
+[doctest] assertions: 3 | 3 passed | 0 failed |
+[doctest] Status: SUCCESS!
+[92232.693] info  vulkan loader: Layer "VK_LAYER_EOS_Overlay" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92232.693] info  vulkan loader: Layer "VK_LAYER_VALVE_steam_overlay" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92232.694] info  vulkan loader: Layer "VK_LAYER_VALVE_steam_fossilize" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92232.694] info  vulkan loader: Layer "VK_LAYER_GAMEPP" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92233.239] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+[92233.283] info  vulkan loader: Layer "VK_LAYER_EOS_Overlay" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92233.283] info  vulkan loader: Layer "VK_LAYER_VALVE_steam_overlay" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92233.284] info  vulkan loader: Layer "VK_LAYER_VALVE_steam_fossilize" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92233.284] info  vulkan loader: Layer "VK_LAYER_GAMEPP" forced disabled because name matches filter of env var 'VK_LOADER_LAYERS_DISABLE'.
+[92233.816] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+exit= | val_lines=0 | [doctest] test cases: 1 | 1 passed | 0 failed | 224 skipped | [doctest] assertions: 3 | 3 passed | 0 failed | | [doctest] Status: SUCCESS!
