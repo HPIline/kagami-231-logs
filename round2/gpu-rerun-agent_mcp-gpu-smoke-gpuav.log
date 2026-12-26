@@ -1,0 +1,78 @@
+Internal ctest changing into directory: E:/kagami/build/msvc-dev
+UpdateCTestConfiguration  from :E:/kagami/build/msvc-dev/DartConfiguration.tcl
+UpdateCTestConfiguration  from :E:/kagami/build/msvc-dev/DartConfiguration.tcl
+Test project E:/kagami/build/msvc-dev
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added setup test assets.mirror0.cook required by fixture mirror0_assets
+Added 1 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 49
+    Start 49: assets.mirror0.cook
+
+49: Test command: "C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" "-DPROBE=E:/kagami/build/msvc-dev/tests/kagami_renderer_gpu_tests.exe" "-DCOOKER=E:/kagami/build/msvc-dev/tools/kagami_cook.exe" "-DSOURCE=E:/kagami/assets/mirror0" "-DOUT=E:/kagami/build/msvc-dev/assets/mirror0" "-DSEARCH=E:/kagami/build/msvc-dev/_deps/kagami_sample_models" "-P" "E:/kagami/tests/support/cook_mirror0.cmake"
+49: Working Directory: E:/kagami/build/msvc-dev/tests
+49: Environment variables: 
+49:  VK_LOADER_LAYERS_DISABLE=~implicit~
+49:  VK_LOADER_DISABLE_DYNAMIC_LIBRARY_UNLOADING=1
+49:  MESA_SHADER_CACHE_DIR=E:/kagami/build/msvc-dev/mesa-shader-cache
+49: Test timeout computed to be: 10000000
+49: [125217.966] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+49: [125218.209] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation core
+49: [125218.344] info  cooked: 7 hit, 0 miss, 0 removed, 0 failed, 0 written
+1/2 Test #49: assets.mirror0.cook ..............   Passed    0.47 sec
+test 56
+    Start 56: agent_mcp.gpu.smoke.gpuav
+
+56: Test command: E:\kagami\build\msvc-dev\tests\kagami_agent_mcp_gpu_tests.exe "--test-suite=gpu-smoke"
+56: Working Directory: E:/kagami/build/msvc-dev/tests
+56: Environment variables: 
+56:  KAGAMI_TEST_VALIDATION=gpuav
+56:  VK_LOADER_LAYERS_DISABLE=~implicit~
+56:  VK_LOADER_DISABLE_DYNAMIC_LIBRARY_UNLOADING=1
+56:  MESA_SHADER_CACHE_DIR=E:/kagami/build/msvc-dev/mesa-shader-cache
+56: Test timeout computed to be: 10000000
+56: [125218.398] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+56: [125218.509] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation gpu-assisted
+56: [125218.539] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+56: [125218.604] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation gpu-assisted
+56: [doctest] doctest version is "2.5.3"
+56: [doctest] run with "--help" for options
+56: ===============================================================================
+56: E:\kagami\tests\agent_mcp\mcp_gpu_test.cpp(49):
+56: TEST SUITE: gpu-smoke
+56: TEST CASE:  A6: rollback restores the hash; commit is captured and resets history
+56: 
+56: E:\kagami\tests\agent_mcp\mcp_gpu_test.cpp(49): FATAL ERROR: test case CRASHED: SIGSEGV - Segmentation violation signal
+56: 
+56: ===============================================================================
+56: [doctest] test cases: 1 | 0 passed | 1 failed | 7 skipped
+56: [doctest] assertions: 1 | 1 passed | 0 failed |
+56: [doctest] Status: FAILURE!
+56: E:\kagami\tests\agent_mcp\mcp_gpu_test.cpp(49): FATAL ERROR: test case CRASHED: SIGABRT - Abort (abnormal termination) signal
+56: 
+56: ===============================================================================
+56: [doctest] test cases: 1 | 4294967295 passed | 2 failed | 7 skipped
+56: [doctest] assertions: 2 |          2 passed | 0 failed |
+56: [doctest] Status: FAILURE!
+2/2 Test #56: agent_mcp.gpu.smoke.gpuav ........***Failed    0.61 sec
+
+The following tests passed:
+	assets.mirror0.cook
+
+50% tests passed, 1 tests failed out of 2
+
+Label Time Summary:
+gpu          =   1.08 sec*proc (2 tests)
+gpu-smoke    =   0.61 sec*proc (1 test)
+
+Total Test time (real) =   1.09 sec
+
+The following tests FAILED:
+	 56 - agent_mcp.gpu.smoke.gpuav (Failed)                gpu gpu-smoke
+Errors while running CTest
+Output from these tests are in: E:/kagami/build/msvc-dev/Testing/Temporary/LastTest.log
+Use "--rerun-failed --output-on-failure" to re-run the failed cases verbosely.
+

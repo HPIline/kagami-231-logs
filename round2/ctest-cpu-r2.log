@@ -1,0 +1,118 @@
+Internal ctest changing into directory: E:/kagami/build/msvc-dev
+Test project E:/kagami/build/msvc-dev
+      Start  1: repo.spdx
+ 1/56 Test  #1: repo.spdx ..................................   Passed    0.15 sec
+      Start  2: repo.strip.detects
+ 2/56 Test  #2: repo.strip.detects .........................   Passed    1.03 sec
+      Start  3: repo.layering
+ 3/56 Test  #3: repo.layering ..............................   Passed    0.39 sec
+      Start  4: repo.layering.fixture.clean
+ 4/56 Test  #4: repo.layering.fixture.clean ................   Passed    0.05 sec
+      Start  5: repo.layering.fixture.upward_include
+ 5/56 Test  #5: repo.layering.fixture.upward_include .......   Passed    0.09 sec
+      Start  6: repo.layering.fixture.same_layer_include
+ 6/56 Test  #6: repo.layering.fixture.same_layer_include ...   Passed    0.09 sec
+      Start  7: repo.layering.fixture.transitive_include
+ 7/56 Test  #7: repo.layering.fixture.transitive_include ...   Passed    0.09 sec
+      Start  8: repo.layering.fixture.relative_include
+ 8/56 Test  #8: repo.layering.fixture.relative_include .....   Passed    0.09 sec
+      Start  9: repo.layering.fixture.backslash_include
+ 9/56 Test  #9: repo.layering.fixture.backslash_include ....   Passed    0.09 sec
+      Start 10: repo.layering.fixture.vulkan_outside_rhi
+10/56 Test #10: repo.layering.fixture.vulkan_outside_rhi ...   Passed    0.09 sec
+      Start 11: repo.layering.fixture.vendor_prefixed
+11/56 Test #11: repo.layering.fixture.vendor_prefixed ......   Passed    0.09 sec
+      Start 12: repo.layering.fixture.misplaced_header
+12/56 Test #12: repo.layering.fixture.misplaced_header .....   Passed    0.09 sec
+      Start 13: repo.layering.fixture.private_reach
+13/56 Test #13: repo.layering.fixture.private_reach ........   Passed    0.09 sec
+      Start 14: repo.layering.fixture.unknown_module
+14/56 Test #14: repo.layering.fixture.unknown_module .......   Passed    0.09 sec
+      Start 15: shader_lib.abi
+15/56 Test #15: shader_lib.abi .............................   Passed    0.73 sec
+      Start 16: schemac.unit
+16/56 Test #16: schemac.unit ...............................   Passed    0.47 sec
+      Start 17: cooker.unit
+17/56 Test #17: cooker.unit ................................   Passed    2.42 sec
+      Start 18: apps.mirror0.perf_report.overlap
+18/56 Test #18: apps.mirror0.perf_report.overlap ...........   Passed    0.84 sec
+      Start 19: apps.mirror0.perf_report.gap
+19/56 Test #19: apps.mirror0.perf_report.gap ...............   Passed    0.04 sec
+      Start 20: apps.mirror0.perf_report.single
+20/56 Test #20: apps.mirror0.perf_report.single ............   Passed    0.04 sec
+      Start 21: apps.mirror0.perf_report.reference
+21/56 Test #21: apps.mirror0.perf_report.reference .........   Passed    0.04 sec
+      Start 22: apps.mirror0.perf_report.slow
+22/56 Test #22: apps.mirror0.perf_report.slow ..............   Passed    0.04 sec
+      Start 23: apps.mirror0.perf_report.floor
+23/56 Test #23: apps.mirror0.perf_report.floor .............   Passed    0.04 sec
+      Start 24: schema.drift
+24/56 Test #24: schema.drift ...............................   Passed    0.82 sec
+      Start 25: core.unit
+25/56 Test #25: core.unit ..................................   Passed    0.71 sec
+      Start 26: core.determinism
+26/56 Test #26: core.determinism ...........................   Passed    0.48 sec
+      Start 27: core.assert
+27/56 Test #27: core.assert ................................   Passed    0.06 sec
+      Start 28: platform.unit
+28/56 Test #28: platform.unit ..............................   Passed    0.70 sec
+      Start 30: rhi.unit
+29/56 Test #30: rhi.unit ...................................   Passed    0.59 sec
+      Start 31: renderer.unit
+30/56 Test #31: renderer.unit ..............................   Passed    0.57 sec
+      Start 32: render_2d.unit
+31/56 Test #32: render_2d.unit .............................   Passed    1.68 sec
+      Start 33: physics.unit
+32/56 Test #33: physics.unit ...............................   Passed   18.65 sec
+      Start 34: runtime.unit
+33/56 Test #34: runtime.unit ...............................   Passed    4.46 sec
+      Start 35: runtime.replay.record
+34/56 Test #35: runtime.replay.record ......................   Passed   19.08 sec
+      Start 36: runtime.replay.determinism
+35/56 Test #36: runtime.replay.determinism .................   Passed   57.91 sec
+      Start 37: agent_mcp.unit
+36/56 Test #37: agent_mcp.unit .............................   Passed    1.50 sec
+      Start 38: render_graph.unit
+37/56 Test #38: render_graph.unit ..........................   Passed    0.63 sec
+      Start 58: platform.gamepad
+38/56 Test #58: platform.gamepad ...........................   Passed    0.71 sec
+      Start 59: runtime.actions
+39/56 Test #59: runtime.actions ............................   Passed    0.87 sec
+      Start 60: runtime.input_replay.record
+40/56 Test #60: runtime.input_replay.record ................   Passed    4.76 sec
+      Start 61: runtime.input_replay.determinism
+41/56 Test #61: runtime.input_replay.determinism ...........   Passed    7.11 sec
+      Start 62: renderer.ldr_flip
+42/56 Test #62: renderer.ldr_flip ..........................   Passed    0.86 sec
+      Start 63: renderer.shader_ray_queries
+43/56 Test #63: renderer.shader_ray_queries ................   Passed    0.84 sec
+      Start 64: tests.mcp_smoke_check.ok
+44/56 Test #64: tests.mcp_smoke_check.ok ...................   Passed    0.05 sec
+      Start 65: tests.mcp_smoke_check.missing4_exit0
+45/56 Test #65: tests.mcp_smoke_check.missing4_exit0 .......   Passed    0.05 sec
+      Start 66: tests.mcp_smoke_check.duplicate3_exit0
+46/56 Test #66: tests.mcp_smoke_check.duplicate3_exit0 .....   Passed    0.05 sec
+      Start 67: tests.mcp_smoke_check.responses_exit1
+47/56 Test #67: tests.mcp_smoke_check.responses_exit1 ......   Passed    0.05 sec
+      Start 68: tools.stress7b
+48/56 Test #68: tools.stress7b .............................   Passed    8.37 sec
+      Start 69: platform.async_reader
+49/56 Test #69: platform.async_reader ......................   Passed    0.76 sec
+      Start 70: render_2d.paragraph
+50/56 Test #70: render_2d.paragraph ........................   Passed    2.93 sec
+      Start 71: render_2d.line_break_conformance
+51/56 Test #71: render_2d.line_break_conformance ...........   Passed    0.72 sec
+      Start 72: render_2d.grapheme_break_conformance
+52/56 Test #72: render_2d.grapheme_break_conformance .......   Passed    0.01 sec
+      Start 73: render_2d.ui
+53/56 Test #73: render_2d.ui ...............................   Passed    1.03 sec
+      Start 74: runtime.ui
+54/56 Test #74: runtime.ui .................................   Passed    1.85 sec
+      Start 75: runtime.input_replay.ui
+55/56 Test #75: runtime.input_replay.ui ....................   Passed    0.09 sec
+      Start 76: apps.mirror0.sequence
+56/56 Test #76: apps.mirror0.sequence ......................   Passed    1.02 sec
+
+100% tests passed, 0 tests failed out of 56
+
+Total Test time (real) = 147.23 sec

@@ -1,0 +1,59 @@
+Internal ctest changing into directory: E:/kagami/build/msvc-dev
+UpdateCTestConfiguration  from :E:/kagami/build/msvc-dev/DartConfiguration.tcl
+UpdateCTestConfiguration  from :E:/kagami/build/msvc-dev/DartConfiguration.tcl
+Test project E:/kagami/build/msvc-dev
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 47
+    Start 47: renderer.gpu.quality.sync
+
+47: Test command: E:\kagami\build\msvc-dev\tests\kagami_renderer_gpu_tests.exe "--test-suite-exclude=gpu-smoke,gpu-perf"
+47: Working Directory: E:/kagami/build/msvc-dev/tests
+47: Environment variables: 
+47:  KAGAMI_TEST_VALIDATION=sync
+47:  VK_LOADER_LAYERS_DISABLE=~implicit~
+47:  VK_LOADER_DISABLE_DYNAMIC_LIBRARY_UNLOADING=1
+47:  MESA_SHADER_CACHE_DIR=E:/kagami/build/msvc-dev/mesa-shader-cache
+47: Test timeout computed to be: 1800
+47: [124730.040] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+47: [124730.287] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+47: [124730.318] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+47: [124730.550] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+47: [doctest] doctest version is "2.5.3"
+47: [doctest] run with "--help" for options
+47: ===============================================================================
+47: E:\kagami\tests\renderer\renderer_blas_test.cpp(76):
+47: TEST CASE:  B4: compacted BLAS free memory and trace the same shadow
+47: 
+47: E:\kagami\tests\renderer\renderer_blas_test.cpp(76): FATAL ERROR: test case CRASHED: SIGSEGV - Segmentation violation signal
+47: 
+47: ===============================================================================
+47: [doctest] test cases: 1 | 0 passed | 1 failed | 133 skipped
+47: [doctest] assertions: 0 | 0 passed | 0 failed |
+47: [doctest] Status: FAILURE!
+47: E:\kagami\tests\renderer\renderer_blas_test.cpp(76): FATAL ERROR: test case CRASHED: SIGABRT - Abort (abnormal termination) signal
+47: 
+47: ===============================================================================
+47: [doctest] test cases: 1 | 4294967295 passed | 2 failed | 133 skipped
+47: [doctest] assertions: 0 |          0 passed | 0 failed |
+47: [doctest] Status: FAILURE!
+1/1 Test #47: renderer.gpu.quality.sync ........***Failed    0.70 sec
+
+0% tests passed, 1 tests failed out of 1
+
+Label Time Summary:
+gpu            =   0.70 sec*proc (1 test)
+gpu-quality    =   0.70 sec*proc (1 test)
+
+Total Test time (real) =   0.71 sec
+
+The following tests FAILED:
+	 47 - renderer.gpu.quality.sync (Failed)                gpu gpu-quality
+Errors while running CTest
+Output from these tests are in: E:/kagami/build/msvc-dev/Testing/Temporary/LastTest.log
+Use "--rerun-failed --output-on-failure" to re-run the failed cases verbosely.
+

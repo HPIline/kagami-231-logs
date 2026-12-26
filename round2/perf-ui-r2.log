@@ -1,0 +1,51 @@
+Internal ctest changing into directory: E:/kagami/build/msvc-release
+UpdateCTestConfiguration  from :E:/kagami/build/msvc-release/DartConfiguration.tcl
+UpdateCTestConfiguration  from :E:/kagami/build/msvc-release/DartConfiguration.tcl
+Test project E:/kagami/build/msvc-release
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 48
+    Start 48: renderer.gpu.perf
+
+48: Test command: E:\kagami\build\msvc-release\tests\kagami_renderer_gpu_tests.exe "--test-suite=gpu-perf"
+48: Working Directory: E:/kagami/build/msvc-release/tests
+48: Environment variables: 
+48:  KAGAMI_TEST_VALIDATION=off
+48:  VK_LOADER_LAYERS_DISABLE=~implicit~
+48:  VK_LOADER_DISABLE_DYNAMIC_LIBRARY_UNLOADING=1
+48:  MESA_SHADER_CACHE_DIR=E:/kagami/build/msvc-release/mesa-shader-cache
+48: Test timeout computed to be: 10000000
+48: [125303.701] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation off
+48: [125303.959] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation off
+48: [doctest] doctest version is "2.5.3"
+48: [doctest] run with "--help" for options
+48: ===============================================================================
+48: E:\kagami\tests\renderer\renderer_ui_budget_test.cpp(63):
+48: TEST SUITE: gpu-perf
+48: TEST CASE:  G-budget: 5,000 quads and 2,000 glyphs at 1440p
+48: 
+48: E:\kagami\tests\renderer\renderer_ui_budget_test.cpp(63): FATAL ERROR: test case CRASHED: SIGSEGV - Segmentation violation signal
+48: 
+48: ===============================================================================
+48: [doctest] test cases: 1 | 0 passed | 1 failed | 130 skipped
+48: [doctest] assertions: 0 | 0 passed | 0 failed |
+48: [doctest] Status: FAILURE!
+1/1 Test #48: renderer.gpu.perf ................***Failed  339.25 sec
+
+0% tests passed, 1 tests failed out of 1
+
+Label Time Summary:
+gpu     = 339.25 sec*proc (1 test)
+perf    = 339.25 sec*proc (1 test)
+
+Total Test time (real) = 339.25 sec
+
+The following tests FAILED:
+	 48 - renderer.gpu.perf (Failed)                        gpu perf
+Errors while running CTest
+Output from these tests are in: E:/kagami/build/msvc-release/Testing/Temporary/LastTest.log
+Use "--rerun-failed --output-on-failure" to re-run the failed cases verbosely.

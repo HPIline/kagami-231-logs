@@ -1,0 +1,60 @@
+Internal ctest changing into directory: E:/kagami/build/msvc-dev
+UpdateCTestConfiguration  from :E:/kagami/build/msvc-dev/DartConfiguration.tcl
+UpdateCTestConfiguration  from :E:/kagami/build/msvc-dev/DartConfiguration.tcl
+Test project E:/kagami/build/msvc-dev
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 45
+    Start 45: renderer.gpu.smoke.sync
+
+45: Test command: E:\kagami\build\msvc-dev\tests\kagami_renderer_gpu_tests.exe "--test-suite=gpu-smoke"
+45: Working Directory: E:/kagami/build/msvc-dev/tests
+45: Environment variables: 
+45:  KAGAMI_TEST_VALIDATION=sync
+45:  VK_LOADER_LAYERS_DISABLE=~implicit~
+45:  VK_LOADER_DISABLE_DYNAMIC_LIBRARY_UNLOADING=1
+45:  MESA_SHADER_CACHE_DIR=E:/kagami/build/msvc-dev/mesa-shader-cache
+45: Test timeout computed to be: 10000000
+45: [123829.042] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+45: [123829.265] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+45: [123829.294] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+45: [123829.504] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+45: [doctest] doctest version is "2.5.3"
+45: [doctest] run with "--help" for options
+45: ===============================================================================
+45: E:\kagami\tests\renderer\renderer_color_test.cpp(160):
+45: TEST SUITE: gpu-smoke
+45: TEST CASE:  scRGB: the test pattern reads back as nits / 80 within 0.5 %
+45: 
+45: E:\kagami\tests\renderer\renderer_color_test.cpp(160): FATAL ERROR: test case CRASHED: SIGSEGV - Segmentation violation signal
+45: 
+45: ===============================================================================
+45: [doctest] test cases: 1 | 0 passed | 1 failed | 133 skipped
+45: [doctest] assertions: 0 | 0 passed | 0 failed |
+45: [doctest] Status: FAILURE!
+45: E:\kagami\tests\renderer\renderer_color_test.cpp(160): FATAL ERROR: test case CRASHED: SIGABRT - Abort (abnormal termination) signal
+45: 
+45: ===============================================================================
+45: [doctest] test cases: 1 | 4294967295 passed | 2 failed | 133 skipped
+45: [doctest] assertions: 0 |          0 passed | 0 failed |
+45: [doctest] Status: FAILURE!
+1/1 Test #45: renderer.gpu.smoke.sync ..........***Failed    0.65 sec
+
+0% tests passed, 1 tests failed out of 1
+
+Label Time Summary:
+gpu          =   0.65 sec*proc (1 test)
+gpu-smoke    =   0.65 sec*proc (1 test)
+
+Total Test time (real) =   0.67 sec
+
+The following tests FAILED:
+	 45 - renderer.gpu.smoke.sync (Failed)                  gpu gpu-smoke
+Errors while running CTest
+Output from these tests are in: E:/kagami/build/msvc-dev/Testing/Temporary/LastTest.log
+Use "--rerun-failed --output-on-failure" to re-run the failed cases verbosely.
+

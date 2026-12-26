@@ -1,0 +1,13 @@
+=== r2 stage1 summary === 
+ec57795a79edde029aab4049d828a4a40e6b16a2
+cmake version 3.31.6-msvc6
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+1.12.1
+=== configure === 
+CONFIGURE_EXIT=0 
+=== build -k 0 === 
+BUILD_EXIT=1 
+=== ctest cpu === 
+CTEST_CPU_EXIT=0 
+R2_STAGE1_DONE 

@@ -1,0 +1,52 @@
+Internal ctest changing into directory: E:/kagami/build/msvc-dev
+UpdateCTestConfiguration  from :E:/kagami/build/msvc-dev/DartConfiguration.tcl
+UpdateCTestConfiguration  from :E:/kagami/build/msvc-dev/DartConfiguration.tcl
+Test project E:/kagami/build/msvc-dev
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 39
+    Start 39: rhi.gpu.sync
+
+39: Test command: E:\kagami\build\msvc-dev\tests\kagami_rhi_gpu_tests.exe
+39: Working Directory: E:/kagami/build/msvc-dev/tests
+39: Environment variables: 
+39:  KAGAMI_TEST_VALIDATION=sync
+39:  VK_LOADER_LAYERS_DISABLE=~implicit~
+39:  VK_LOADER_DISABLE_DYNAMIC_LIBRARY_UNLOADING=1
+39:  MESA_SHADER_CACHE_DIR=E:/kagami/build/msvc-dev/mesa-shader-cache
+39: Test timeout computed to be: 10000000
+39: [123825.669] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+39: [123825.800] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+39: [123825.829] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+39: [123825.894] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+39: [doctest] doctest version is "2.5.3"
+39: [doctest] run with "--help" for options
+39: ===============================================================================
+39: E:\kagami\tests\rhi\rhi_commands_gpu_test.cpp(43):
+39: TEST CASE:  indirect dispatch and count-limited mesh draws read GPU-written arguments
+39: 
+39: E:\kagami\tests\rhi\rhi_commands_gpu_test.cpp(43): FATAL ERROR: test case CRASHED: SIGSEGV - Segmentation violation signal
+39: 
+39: ===============================================================================
+39: [doctest] test cases: 1 | 0 passed | 1 failed | 21 skipped
+39: [doctest] assertions: 2 | 2 passed | 0 failed |
+39: [doctest] Status: FAILURE!
+1/1 Test #39: rhi.gpu.sync .....................***Failed    0.30 sec
+
+0% tests passed, 1 tests failed out of 1
+
+Label Time Summary:
+gpu    =   0.30 sec*proc (1 test)
+
+Total Test time (real) =   0.31 sec
+
+The following tests FAILED:
+	 39 - rhi.gpu.sync (Failed)                             gpu
+Errors while running CTest
+Output from these tests are in: E:/kagami/build/msvc-dev/Testing/Temporary/LastTest.log
+Use "--rerun-failed --output-on-failure" to re-run the failed cases verbosely.
+

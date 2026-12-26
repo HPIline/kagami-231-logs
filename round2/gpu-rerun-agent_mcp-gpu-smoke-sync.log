@@ -1,0 +1,55 @@
+Internal ctest changing into directory: E:/kagami/build/msvc-dev
+UpdateCTestConfiguration  from :E:/kagami/build/msvc-dev/DartConfiguration.tcl
+UpdateCTestConfiguration  from :E:/kagami/build/msvc-dev/DartConfiguration.tcl
+Test project E:/kagami/build/msvc-dev
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added setup test assets.mirror0.cook required by fixture mirror0_assets
+Added 1 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 49
+    Start 49: assets.mirror0.cook
+
+49: Test command: "C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" "-DPROBE=E:/kagami/build/msvc-dev/tests/kagami_renderer_gpu_tests.exe" "-DCOOKER=E:/kagami/build/msvc-dev/tools/kagami_cook.exe" "-DSOURCE=E:/kagami/assets/mirror0" "-DOUT=E:/kagami/build/msvc-dev/assets/mirror0" "-DSEARCH=E:/kagami/build/msvc-dev/_deps/kagami_sample_models" "-P" "E:/kagami/tests/support/cook_mirror0.cmake"
+49: Working Directory: E:/kagami/build/msvc-dev/tests
+49: Environment variables: 
+49:  VK_LOADER_LAYERS_DISABLE=~implicit~
+49:  VK_LOADER_DISABLE_DYNAMIC_LIBRARY_UNLOADING=1
+49:  MESA_SHADER_CACHE_DIR=E:/kagami/build/msvc-dev/mesa-shader-cache
+49: Test timeout computed to be: 10000000
+49: [124975.599] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+49: [124975.842] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation core
+49: [124975.977] info  cooked: 7 hit, 0 miss, 0 removed, 0 failed, 0 written
+1/2 Test #49: assets.mirror0.cook ..............   Passed    0.47 sec
+test 55
+    Start 55: agent_mcp.gpu.smoke.sync
+
+55: Test command: E:\kagami\build\msvc-dev\tests\kagami_agent_mcp_gpu_tests.exe "--test-suite=gpu-smoke"
+55: Working Directory: E:/kagami/build/msvc-dev/tests
+55: Environment variables: 
+55:  KAGAMI_TEST_VALIDATION=sync
+55:  VK_LOADER_LAYERS_DISABLE=~implicit~
+55:  VK_LOADER_DISABLE_DYNAMIC_LIBRARY_UNLOADING=1
+55:  MESA_SHADER_CACHE_DIR=E:/kagami/build/msvc-dev/mesa-shader-cache
+55: Test timeout computed to be: 10000000
+55: [124976.029] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+55: [124976.165] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+55: [124976.195] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+55: [124976.262] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+55: [doctest] doctest version is "2.5.3"
+55: [doctest] run with "--help" for options
+55: ===============================================================================
+55: E:\kagami\tests\agent_mcp\mcp_gpu_test.cpp(49):
+55: TEST SUITE: gpu-smoke
+55: TEST CASE:  A6: rollback restores the hash; commit is captured and resets history
+55: 
+55: E:\kagami\tests\agent_mcp\mcp_gpu_test.cpp(49): FATAL ERROR: test case CRASHED: SIGSEGV - Segmentation violation signal
+55: 
+55: ===============================================================================
+55: [doctest] test cases: 1 | 0 passed | 1 failed | 7 skipped
+55: [doctest] assertions: 1 | 1 passed | 0 failed |
+55: [doctest] Status: FAILURE!
+
+[rerun driver] TIMEOUT after 240 s: suite did not finish; test process killed by rerun driver.

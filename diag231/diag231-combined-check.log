@@ -1,0 +1,17 @@
+=== mesh-shader triangle* (combined module, 09aa6103)
+[doctest] doctest version is "2.5.3"
+[doctest] run with "--help" for options
+===============================================================================
+G:\kagami\tests\rhi\rhi_rendering_gpu_test.cpp(114):
+TEST CASE:  mesh-shader triangle renders the expected pixels
+
+G:\kagami\tests\rhi\rhi_rendering_gpu_test.cpp(114): FATAL ERROR: test case CRASHED: SIGSEGV - Segmentation violation signal
+
+===============================================================================
+[doctest] test cases: 1 | 0 passed | 1 failed | 23 skipped
+[doctest] assertions: 4 | 4 passed | 0 failed |
+[doctest] Status: FAILURE!
+[80987.865] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation off
+[80987.964] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation off
+
+exit 1

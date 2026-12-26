@@ -1,0 +1,105 @@
+﻿cases run (one process per case, 240s hard timeout each)
+=== mesh-shader triangle*
+[doctest] doctest version is "2.5.3"
+[doctest] run with "--help" for options
+===============================================================================
+E:\kagami\tests\rhi\rhi_rendering_gpu_test.cpp(35):
+TEST CASE:  mesh-shader triangle renders the expected pixels
+
+E:\kagami\tests\rhi\rhi_rendering_gpu_test.cpp(35): FATAL ERROR: test case CRASHED: SIGSEGV - Segmentation violation signal
+
+===============================================================================
+[doctest] test cases: 1 | 0 passed | 1 failed | 21 skipped
+[doctest] assertions: 2 | 2 passed | 0 failed |
+[doctest] Status: FAILURE!
+
+[175246.563] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation off
+[175246.647] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation off
+
+exit 1
+=== copyTexture*
+[doctest] doctest version is "2.5.3"
+[doctest] run with "--help" for options
+===============================================================================
+[doctest] test cases: 1 | 1 passed | 0 failed | 21 skipped
+[doctest] assertions: 3 | 3 passed | 0 failed |
+[doctest] Status: SUCCESS!
+
+[175246.841] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation off
+[175246.925] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation off
+
+exit 0
+=== bindless textures*
+[doctest] doctest version is "2.5.3"
+[doctest] run with "--help" for options
+===============================================================================
+[doctest] test cases:  1 |  1 passed | 0 failed | 21 skipped
+[doctest] assertions: 54 | 54 passed | 0 failed |
+[doctest] Status: SUCCESS!
+
+[175247.137] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation off
+[175247.221] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation off
+
+exit 0
+=== 3D textures*
+[doctest] doctest version is "2.5.3"
+[doctest] run with "--help" for options
+===============================================================================
+[doctest] test cases:  1 |  1 passed | 0 failed | 21 skipped
+[doctest] assertions: 30 | 30 passed | 0 failed |
+[doctest] Status: SUCCESS!
+
+[175247.357] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation off
+[175247.442] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation off
+
+exit 0
+=== compute RayQuery hits*
+[doctest] doctest version is "2.5.3"
+[doctest] run with "--help" for options
+===============================================================================
+E:\kagami\tests\rhi\rhi_rendering_gpu_test.cpp(107):
+TEST CASE:  compute RayQuery hits a one-triangle BLAS/TLAS exactly where expected, before and after a TLAS refit
+
+E:\kagami\tests\rhi\rhi_rendering_gpu_test.cpp(246): ERROR: CHECK( mismatches == 0 ) is NOT correct!
+  values: CHECK( 128 == 0 )
+
+E:\kagami\tests\rhi\rhi_rendering_gpu_test.cpp(247): ERROR: CHECK( hitCount > 64 ) is NOT correct!
+  values: CHECK( 0 >  64 )
+
+E:\kagami\tests\rhi\rhi_rendering_gpu_test.cpp(246): ERROR: CHECK( mismatches == 0 ) is NOT correct!
+  values: CHECK( 128 == 0 )
+
+E:\kagami\tests\rhi\rhi_rendering_gpu_test.cpp(247): ERROR: CHECK( hitCount > 64 ) is NOT correct!
+  values: CHECK( 0 >  64 )
+
+===============================================================================
+[doctest] test cases:  1 | 0 passed | 1 failed | 21 skipped
+[doctest] assertions: 10 | 6 passed | 4 failed |
+[doctest] Status: FAILURE!
+
+[175247.575] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation off
+[175247.664] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation off
+
+exit 1
+=== a compacted BLAS*
+[doctest] doctest version is "2.5.3"
+[doctest] run with "--help" for options
+===============================================================================
+E:\kagami\tests\rhi\rhi_commands_gpu_test.cpp(299):
+TEST CASE:  a compacted BLAS traces exactly like its source
+
+E:\kagami\tests\rhi\rhi_commands_gpu_test.cpp(444): MESSAGE: BLAS storage 48064 B, compacted 27456 B
+
+E:\kagami\tests\rhi\rhi_commands_gpu_test.cpp(467): ERROR: CHECK( hitCount > (kGrid * kGrid) / 4 ) is NOT correct!
+  values: CHECK( 0 >  1024 )
+
+===============================================================================
+[doctest] test cases:  1 |  0 passed | 1 failed | 21 skipped
+[doctest] assertions: 11 | 10 passed | 1 failed |
+[doctest] Status: FAILURE!
+
+[175273.563] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation off
+[175273.660] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation off
+
+exit 1
+ALL-CASES-DONE

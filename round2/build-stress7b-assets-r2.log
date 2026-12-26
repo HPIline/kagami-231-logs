@@ -1,0 +1,4 @@
+[0/2] Re-checking globbed directories...
+[1/2] Cooking the full Stress-7b courtyard
+[125941.776] info  Stress-7b: 11979400 unique triangles, 20000 instances (400 emissive), 600 textures
+[125941.880] info  cooked: 0 hit, 1 miss, 0 removed, 0 failed, 842 written

@@ -1,0 +1,12 @@
+=== diag231 build summary === 
+09aa6103f9244a398586b4121e76f0ee507fd927
+cmake version 3.31.6-msvc6
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+1.12.1
+C:\VulkanSDK\1.4.363.1\Bin\spirv-as.exe
+=== configure === 
+CONFIGURE_EXIT=0 
+=== build kagami_rhi_gpu_tests === 
+BUILD_EXIT=0 
+DIAG231_BUILD_DONE 

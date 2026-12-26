@@ -1,0 +1,83 @@
+[0/2] Re-checking globbed directories...
+[1/83] Building C object CMakeFiles\kagami_volk.dir\deps\kagami_volk\volk.c.obj
+[2/83] Building CXX object engine\CMakeFiles\kagami_platform.dir\platform\src\keycodes.cpp.obj
+[3/83] Building CXX object engine\CMakeFiles\kagami_platform.dir\platform\src\window.cpp.obj
+[4/83] Building C object CMakeFiles\kagami_yyjson.dir\deps\kagami_yyjson\src\yyjson.c.obj
+[5/83] Building CXX object engine\CMakeFiles\kagami_core.dir\core\src\arena.cpp.obj
+[6/83] Building CXX object engine\CMakeFiles\kagami_platform.dir\platform\src\gamepad.cpp.obj
+[7/83] Building CXX object engine\CMakeFiles\kagami_core.dir\core\src\assert.cpp.obj
+[8/83] Building CXX object engine\CMakeFiles\kagami_core.dir\core\src\guid.cpp.obj
+[9/83] Building CXX object engine\CMakeFiles\kagami_core.dir\core\src\jobs.cpp.obj
+[10/83] Building CXX object engine\CMakeFiles\kagami_platform.dir\platform\src\backend_common.cpp.obj
+[11/83] Building CXX object CMakeFiles\kagami_vma.dir\kagami_generated\vma_impl.cpp.obj
+[12/83] Building CXX object engine\CMakeFiles\kagami_platform.dir\platform\src\win32\win32_display_color.cpp.obj
+[13/83] Linking C static library kagami_volk.lib
+[14/83] Building CXX object engine\CMakeFiles\kagami_core.dir\core\src\hash.cpp.obj
+[15/83] Building CXX object engine\CMakeFiles\kagami_platform.dir\platform\src\gamepad_evdev.cpp.obj
+[16/83] Linking C static library kagami_yyjson.lib
+[17/83] Building CXX object engine\CMakeFiles\kagami_rhi.dir\rhi\src\dlss.cpp.obj
+[18/83] Building CXX object engine\CMakeFiles\kagami_rhi.dir\rhi\src\fsr4.cpp.obj
+[19/83] Building CXX object engine\CMakeFiles\kagami_platform.dir\platform\src\win32\win32_tsf.cpp.obj
+[20/83] Building CXX object engine\CMakeFiles\kagami_platform.dir\platform\src\audio_output.cpp.obj
+[21/83] Linking CXX static library kagami_vma.lib
+[22/83] Building CXX object engine\CMakeFiles\kagami_core.dir\core\src\log.cpp.obj
+[23/83] Building CXX object engine\CMakeFiles\kagami_platform.dir\platform\src\system.cpp.obj
+[24/83] Building CXX object engine\CMakeFiles\kagami_platform.dir\platform\src\win32\audio_wasapi.cpp.obj
+[25/83] Building CXX object engine\CMakeFiles\kagami_rhi.dir\rhi\src\spirv.cpp.obj
+[26/83] Building CXX object engine\CMakeFiles\kagami_platform.dir\platform\src\directories.cpp.obj
+[27/83] Building CXX object engine\CMakeFiles\kagami_rhi.dir\rhi\src\queue_selection.cpp.obj
+[28/83] Building CXX object engine\CMakeFiles\kagami_platform.dir\platform\src\win32\gamepad_xinput.cpp.obj
+[29/83] Linking CXX static library engine\kagami_core.lib
+[30/83] Building CXX object engine\CMakeFiles\kagami_rhi.dir\rhi\src\xess.cpp.obj
+[31/83] Building CXX object engine\CMakeFiles\kagami_platform.dir\platform\src\async_reader.cpp.obj
+[32/83] Building CXX object engine\CMakeFiles\kagami_platform.dir\platform\src\gamepad_mapping.cpp.obj
+[33/83] Building CXX object engine\CMakeFiles\kagami_platform.dir\platform\src\win32\file_watcher_win32.cpp.obj
+[34/83] Building CXX object engine\CMakeFiles\kagami_platform.dir\platform\src\win32\async_reader_win32.cpp.obj
+[35/83] Building CXX object engine\CMakeFiles\kagami_platform.dir\platform\src\win32\win32_window.cpp.obj
+[36/83] Building CXX object engine\CMakeFiles\kagami_rhi.dir\rhi\src\commands.cpp.obj
+[37/83] Building CXX object engine\CMakeFiles\kagami_rhi.dir\rhi\src\frame_submission.cpp.obj
+[38/83] Building CXX object engine\CMakeFiles\kagami_rhi.dir\rhi\src\conversions.cpp.obj
+[39/83] Building CXX object engine\CMakeFiles\kagami_rhi.dir\rhi\src\acceleration.cpp.obj
+[40/83] Building CXX object engine\CMakeFiles\kagami_rhi.dir\rhi\src\diagnostics.cpp.obj
+[41/83] Building CXX object engine\CMakeFiles\kagami_rhi.dir\rhi\src\buffers_memory.cpp.obj
+[42/83] Linking CXX static library engine\kagami_platform.lib
+[43/83] Building CXX object engine\CMakeFiles\kagami_rhi.dir\rhi\src\pipelines.cpp.obj
+[44/83] Building CXX object engine\CMakeFiles\kagami_render_graph.dir\render_graph\src\profiling.cpp.obj
+[45/83] Building CXX object engine\CMakeFiles\kagami_rhi.dir\rhi\src\retirement.cpp.obj
+[46/83] Building CXX object engine\CMakeFiles\kagami_rhi.dir\rhi\src\device.cpp.obj
+[47/83] Building CXX object engine\CMakeFiles\kagami_render_graph.dir\render_graph\src\render_graph.cpp.obj
+[48/83] Building CXX object engine\CMakeFiles\kagami_rhi.dir\rhi\src\fsr_frame_generation.cpp.obj
+[49/83] Building CXX object engine\CMakeFiles\kagami_rhi.dir\rhi\src\ngx.cpp.obj
+[50/83] Building CXX object engine\CMakeFiles\kagami_render_graph.dir\render_graph\src\compile.cpp.obj
+[51/83] Building CXX object engine\CMakeFiles\kagami_rhi.dir\rhi\src\adapter.cpp.obj
+[52/83] Building CXX object engine\CMakeFiles\kagami_render_graph.dir\render_graph\src\synchronize.cpp.obj
+[53/83] Generating spirv/rhi/shaders/mesh_triangle_block.spv
+[54/83] Generating spirv/rhi/shaders/mesh_triangle_plain_block.spv
+[55/83] Building CXX object engine\CMakeFiles\kagami_rhi.dir\rhi\src\vendor_upscalers.cpp.obj
+[56/83] Building CXX object engine\CMakeFiles\kagami_rhi.dir\rhi\src\textures_samplers.cpp.obj
+[57/83] Building CXX object engine\CMakeFiles\kagami_rhi.dir\rhi\src\pipeline_cache.cpp.obj
+[58/83] Building CXX object engine\CMakeFiles\kagami_rhi.dir\rhi\src\swapchain.cpp.obj
+[59/83] Building CXX object engine\CMakeFiles\kagami_render_graph.dir\render_graph\src\execute.cpp.obj
+[60/83] Linking CXX static library engine\kagami_rhi.lib
+[61/83] Linking CXX static library engine\kagami_render_graph.lib
+[62/83] Slang -> SPIR-V: rhi/shaders/ray_query_sphere
+[63/83] Slang -> SPIR-V: rhi/shaders/buffer_checksum
+[64/83] Slang -> SPIR-V: rhi/shaders/mesh_triangle
+[65/83] Slang -> SPIR-V: rhi/shaders/ray_query
+[66/83] Slang -> SPIR-V: rhi/shaders/mesh_triangle_plain_meshMain
+[67/83] Slang -> SPIR-V: rhi/shaders/mesh_triangle_meshMain
+[68/83] Slang -> SPIR-V: rhi/shaders/mesh_triangle_fragmentMain
+[69/83] Slang -> SPIR-V: rhi/shaders/mesh_triangle_plain_fragmentMain
+[70/83] Slang -> SPIR-V: rhi/shaders/indirect
+[71/83] Slang -> SPIR-V: rhi/shaders/dn_probe
+[72/83] Slang -> SPIR-V: rhi/shaders/volume_texture
+[73/83] Slang -> SPIR-V: rhi/shaders/bindless_sample
+[74/83] Building CXX object tests\CMakeFiles\kagami_rhi_gpu_tests.dir\rhi\rhi_tlas_benchmark_gpu_test.cpp.obj
+[75/83] Building CXX object tests\CMakeFiles\kagami_rhi_gpu_tests.dir\rhi\rhi_rendering_gpu_test.cpp.obj
+[76/83] Building CXX object tests\CMakeFiles\kagami_rhi_gpu_tests.dir\rhi\rhi_execution_gpu_test.cpp.obj
+[77/83] Building CXX object tests\CMakeFiles\kagami_rhi_gpu_tests.dir\rhi\rhi_commands_gpu_test.cpp.obj
+[78/83] Building CXX object tests\CMakeFiles\kagami_rhi_gpu_tests.dir\rhi\rhi_coop_matrix_probe_gpu_test.cpp.obj
+[79/83] Building CXX object tests\CMakeFiles\kagami_rhi_gpu_tests.dir\rhi\rhi_ray_query_sphere_gpu_test.cpp.obj
+[80/83] Building CXX object tests\CMakeFiles\kagami_rhi_gpu_tests.dir\rhi\rhi_resources_gpu_test.cpp.obj
+[81/83] Building CXX object tests\CMakeFiles\kagami_rhi_gpu_tests.dir\rhi\rhi_gpu_main.cpp.obj
+[82/83] Linking CXX executable tests\kagami_rhi_gpu_tests.exe

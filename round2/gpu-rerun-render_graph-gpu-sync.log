@@ -1,0 +1,60 @@
+Internal ctest changing into directory: E:/kagami/build/msvc-dev
+UpdateCTestConfiguration  from :E:/kagami/build/msvc-dev/DartConfiguration.tcl
+UpdateCTestConfiguration  from :E:/kagami/build/msvc-dev/DartConfiguration.tcl
+Test project E:/kagami/build/msvc-dev
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 41
+    Start 41: render_graph.gpu.sync
+
+41: Test command: E:\kagami\build\msvc-dev\tests\kagami_render_graph_gpu_tests.exe
+41: Working Directory: E:/kagami/build/msvc-dev/tests
+41: Environment variables: 
+41:  KAGAMI_TEST_VALIDATION=sync
+41:  VK_LOADER_LAYERS_DISABLE=~implicit~
+41:  VK_LOADER_DISABLE_DYNAMIC_LIBRARY_UNLOADING=1
+41:  MESA_SHADER_CACHE_DIR=E:/kagami/build/msvc-dev/mesa-shader-cache
+41: Test timeout computed to be: 10000000
+41: [123826.483] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+41: [123826.610] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+41: [123826.639] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+41: [123826.698] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+41: [123827.007] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+41: [123827.064] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+41: [doctest] doctest version is "2.5.3"
+41: [doctest] run with "--help" for options
+41: ===============================================================================
+41: E:\kagami\tests\render_graph\render_graph_gpu_aliasing_test.cpp(35):
+41: TEST CASE:  aliased transients stay isolated with two frames in flight and reuse their slot
+41: 
+41: E:\kagami\tests\render_graph\render_graph_gpu_aliasing_test.cpp(160): MESSAGE: aliasing: 25165824 transient bytes placed in a 8388608-byte block (66.7% saved)
+41: 
+41: ===============================================================================
+41: E:\kagami\tests\render_graph\render_graph_gpu_aliasing_test.cpp(170):
+41: TEST CASE:  aliased textures and buffers render exact results, including over a write-only predecessor
+41: 
+41: E:\kagami\tests\render_graph\render_graph_gpu_aliasing_test.cpp(170): FATAL ERROR: test case CRASHED: SIGSEGV - Segmentation violation signal
+41: 
+41: ===============================================================================
+41: [doctest] test cases:  2 |  1 passed | 1 failed | 4 skipped
+41: [doctest] assertions: 27 | 27 passed | 0 failed |
+41: [doctest] Status: FAILURE!
+1/1 Test #41: render_graph.gpu.sync ............***Failed    0.65 sec
+
+0% tests passed, 1 tests failed out of 1
+
+Label Time Summary:
+gpu    =   0.65 sec*proc (1 test)
+
+Total Test time (real) =   0.66 sec
+
+The following tests FAILED:
+	 41 - render_graph.gpu.sync (Failed)                    gpu
+Errors while running CTest
+Output from these tests are in: E:/kagami/build/msvc-dev/Testing/Temporary/LastTest.log
+Use "--rerun-failed --output-on-failure" to re-run the failed cases verbosely.
+

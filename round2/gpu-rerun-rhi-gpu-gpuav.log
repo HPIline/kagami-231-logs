@@ -1,0 +1,52 @@
+Internal ctest changing into directory: E:/kagami/build/msvc-dev
+UpdateCTestConfiguration  from :E:/kagami/build/msvc-dev/DartConfiguration.tcl
+UpdateCTestConfiguration  from :E:/kagami/build/msvc-dev/DartConfiguration.tcl
+Test project E:/kagami/build/msvc-dev
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 40
+    Start 40: rhi.gpu.gpuav
+
+40: Test command: E:\kagami\build\msvc-dev\tests\kagami_rhi_gpu_tests.exe
+40: Working Directory: E:/kagami/build/msvc-dev/tests
+40: Environment variables: 
+40:  KAGAMI_TEST_VALIDATION=gpuav
+40:  VK_LOADER_LAYERS_DISABLE=~implicit~
+40:  VK_LOADER_DISABLE_DYNAMIC_LIBRARY_UNLOADING=1
+40:  MESA_SHADER_CACHE_DIR=E:/kagami/build/msvc-dev/mesa-shader-cache
+40: Test timeout computed to be: 10000000
+40: [123826.108] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+40: [123826.242] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation gpu-assisted
+40: [123826.271] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+40: [123826.341] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation gpu-assisted
+40: [doctest] doctest version is "2.5.3"
+40: [doctest] run with "--help" for options
+40: ===============================================================================
+40: E:\kagami\tests\rhi\rhi_commands_gpu_test.cpp(43):
+40: TEST CASE:  indirect dispatch and count-limited mesh draws read GPU-written arguments
+40: 
+40: E:\kagami\tests\rhi\rhi_commands_gpu_test.cpp(43): FATAL ERROR: test case CRASHED: SIGSEGV - Segmentation violation signal
+40: 
+40: ===============================================================================
+40: [doctest] test cases: 1 | 0 passed | 1 failed | 21 skipped
+40: [doctest] assertions: 2 | 2 passed | 0 failed |
+40: [doctest] Status: FAILURE!
+1/1 Test #40: rhi.gpu.gpuav ....................***Failed    0.30 sec
+
+0% tests passed, 1 tests failed out of 1
+
+Label Time Summary:
+gpu    =   0.30 sec*proc (1 test)
+
+Total Test time (real) =   0.31 sec
+
+The following tests FAILED:
+	 40 - rhi.gpu.gpuav (Failed)                            gpu
+Errors while running CTest
+Output from these tests are in: E:/kagami/build/msvc-dev/Testing/Temporary/LastTest.log
+Use "--rerun-failed --output-on-failure" to re-run the failed cases verbosely.
+

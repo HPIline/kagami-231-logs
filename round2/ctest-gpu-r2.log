@@ -1,0 +1,378 @@
+Internal ctest changing into directory: E:/kagami/build/msvc-dev
+Test project E:/kagami/build/msvc-dev
+      Start 39: rhi.gpu.sync
+ 1/16 Test #39: rhi.gpu.sync ............................***Failed    1.25 sec
+[120836.955] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+[120837.087] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+[120837.117] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+[120837.179] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+[doctest] doctest version is "2.5.3"
+[doctest] run with "--help" for options
+===============================================================================
+E:\kagami\tests\rhi\rhi_commands_gpu_test.cpp(43):
+TEST CASE:  indirect dispatch and count-limited mesh draws read GPU-written arguments
+
+E:\kagami\tests\rhi\rhi_commands_gpu_test.cpp(43): FATAL ERROR: test case CRASHED: SIGSEGV - Segmentation violation signal
+
+===============================================================================
+[doctest] test cases: 1 | 0 passed | 1 failed | 21 skipped
+[doctest] assertions: 2 | 2 passed | 0 failed |
+[doctest] Status: FAILURE!
+
+      Start 40: rhi.gpu.gpuav
+ 2/16 Test #40: rhi.gpu.gpuav ...........................***Failed    0.45 sec
+[120837.253] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+[120837.398] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation gpu-assisted
+[120837.427] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+[120837.490] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation gpu-assisted
+[doctest] doctest version is "2.5.3"
+[doctest] run with "--help" for options
+===============================================================================
+E:\kagami\tests\rhi\rhi_commands_gpu_test.cpp(43):
+TEST CASE:  indirect dispatch and count-limited mesh draws read GPU-written arguments
+
+E:\kagami\tests\rhi\rhi_commands_gpu_test.cpp(43): FATAL ERROR: test case CRASHED: SIGSEGV - Segmentation violation signal
+
+===============================================================================
+[doctest] test cases: 1 | 0 passed | 1 failed | 21 skipped
+[doctest] assertions: 2 | 2 passed | 0 failed |
+[doctest] Status: FAILURE!
+
+      Start 41: render_graph.gpu.sync
+ 3/16 Test #41: render_graph.gpu.sync ...................***Failed    1.24 sec
+[120838.292] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+[120838.420] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+[120838.449] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+[120838.512] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+[120838.817] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+[120838.870] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+[doctest] doctest version is "2.5.3"
+[doctest] run with "--help" for options
+===============================================================================
+E:\kagami\tests\render_graph\render_graph_gpu_aliasing_test.cpp(35):
+TEST CASE:  aliased transients stay isolated with two frames in flight and reuse their slot
+
+E:\kagami\tests\render_graph\render_graph_gpu_aliasing_test.cpp(160): MESSAGE: aliasing: 25165824 transient bytes placed in a 8388608-byte block (66.7% saved)
+
+===============================================================================
+E:\kagami\tests\render_graph\render_graph_gpu_aliasing_test.cpp(170):
+TEST CASE:  aliased textures and buffers render exact results, including over a write-only predecessor
+
+E:\kagami\tests\render_graph\render_graph_gpu_aliasing_test.cpp(170): FATAL ERROR: test case CRASHED: SIGSEGV - Segmentation violation signal
+
+===============================================================================
+[doctest] test cases:  2 |  1 passed | 1 failed | 4 skipped
+[doctest] assertions: 27 | 27 passed | 0 failed |
+[doctest] Status: FAILURE!
+
+      Start 42: render_graph.gpu.sync.transfer_queue
+ 4/16 Test #42: render_graph.gpu.sync.transfer_queue ....***Failed    0.53 sec
+[120838.935] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+[120839.087] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+[120839.117] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+[120839.171] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+[120839.343] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+[120839.397] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+[doctest] doctest version is "2.5.3"
+[doctest] run with "--help" for options
+===============================================================================
+E:\kagami\tests\render_graph\render_graph_gpu_aliasing_test.cpp(35):
+TEST CASE:  aliased transients stay isolated with two frames in flight and reuse their slot
+
+E:\kagami\tests\render_graph\render_graph_gpu_aliasing_test.cpp(160): MESSAGE: aliasing: 25165824 transient bytes placed in a 8388608-byte block (66.7% saved)
+
+===============================================================================
+E:\kagami\tests\render_graph\render_graph_gpu_aliasing_test.cpp(170):
+TEST CASE:  aliased textures and buffers render exact results, including over a write-only predecessor
+
+E:\kagami\tests\render_graph\render_graph_gpu_aliasing_test.cpp(170): FATAL ERROR: test case CRASHED: SIGSEGV - Segmentation violation signal
+
+===============================================================================
+[doctest] test cases:  2 |  1 passed | 1 failed | 4 skipped
+[doctest] assertions: 27 | 27 passed | 0 failed |
+[doctest] Status: FAILURE!
+
+      Start 43: render_graph.gpu.gpuav
+ 5/16 Test #43: render_graph.gpu.gpuav ..................***Failed    0.54 sec
+[120839.464] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+[120839.612] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation gpu-assisted
+[120839.640] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+[120839.695] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation gpu-assisted
+[120839.879] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+[120839.934] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation gpu-assisted
+[doctest] doctest version is "2.5.3"
+[doctest] run with "--help" for options
+===============================================================================
+E:\kagami\tests\render_graph\render_graph_gpu_aliasing_test.cpp(35):
+TEST CASE:  aliased transients stay isolated with two frames in flight and reuse their slot
+
+E:\kagami\tests\render_graph\render_graph_gpu_aliasing_test.cpp(160): MESSAGE: aliasing: 25165824 transient bytes placed in a 8388608-byte block (66.7% saved)
+
+===============================================================================
+E:\kagami\tests\render_graph\render_graph_gpu_aliasing_test.cpp(170):
+TEST CASE:  aliased textures and buffers render exact results, including over a write-only predecessor
+
+E:\kagami\tests\render_graph\render_graph_gpu_aliasing_test.cpp(170): FATAL ERROR: test case CRASHED: SIGSEGV - Segmentation violation signal
+
+===============================================================================
+[doctest] test cases:  2 |  1 passed | 1 failed | 4 skipped
+[doctest] assertions: 27 | 27 passed | 0 failed |
+[doctest] Status: FAILURE!
+
+      Start 44: render_graph.gpu.gpuav.transfer_queue
+ 6/16 Test #44: render_graph.gpu.gpuav.transfer_queue ...***Failed    0.56 sec
+[120840.005] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+[120840.140] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation gpu-assisted
+[120840.167] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+[120840.222] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation gpu-assisted
+[120840.434] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+[120840.491] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation gpu-assisted
+[doctest] doctest version is "2.5.3"
+[doctest] run with "--help" for options
+===============================================================================
+E:\kagami\tests\render_graph\render_graph_gpu_aliasing_test.cpp(35):
+TEST CASE:  aliased transients stay isolated with two frames in flight and reuse their slot
+
+E:\kagami\tests\render_graph\render_graph_gpu_aliasing_test.cpp(160): MESSAGE: aliasing: 25165824 transient bytes placed in a 8388608-byte block (66.7% saved)
+
+===============================================================================
+E:\kagami\tests\render_graph\render_graph_gpu_aliasing_test.cpp(170):
+TEST CASE:  aliased textures and buffers render exact results, including over a write-only predecessor
+
+E:\kagami\tests\render_graph\render_graph_gpu_aliasing_test.cpp(170): FATAL ERROR: test case CRASHED: SIGSEGV - Segmentation violation signal
+
+===============================================================================
+[doctest] test cases:  2 |  1 passed | 1 failed | 4 skipped
+[doctest] assertions: 27 | 27 passed | 0 failed |
+[doctest] Status: FAILURE!
+
+      Start 45: renderer.gpu.smoke.sync
+ 7/16 Test #45: renderer.gpu.smoke.sync .................***Failed    2.80 sec
+[120842.948] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+[120843.073] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+[120843.102] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+[120843.159] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+[doctest] doctest version is "2.5.3"
+[doctest] run with "--help" for options
+===============================================================================
+E:\kagami\tests\renderer\renderer_color_test.cpp(160):
+TEST SUITE: gpu-smoke
+TEST CASE:  scRGB: the test pattern reads back as nits / 80 within 0.5 %
+
+E:\kagami\tests\renderer\renderer_color_test.cpp(160): FATAL ERROR: test case CRASHED: SIGSEGV - Segmentation violation signal
+
+===============================================================================
+[doctest] test cases: 1 | 0 passed | 1 failed | 133 skipped
+[doctest] assertions: 0 | 0 passed | 0 failed |
+[doctest] Status: FAILURE!
+E:\kagami\tests\renderer\renderer_color_test.cpp(160): FATAL ERROR: test case CRASHED: SIGABRT - Abort (abnormal termination) signal
+
+===============================================================================
+[doctest] test cases: 1 | 4294967295 passed | 2 failed | 133 skipped
+[doctest] assertions: 0 |          0 passed | 0 failed |
+[doctest] Status: FAILURE!
+
+      Start 46: renderer.gpu.smoke.gpuav
+ 8/16 Test #46: renderer.gpu.smoke.gpuav ................***Timeout 900.15 sec
+[120843.362] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+[120843.509] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation gpu-assisted
+[120843.539] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+[120843.599] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation gpu-assisted
+[doctest] doctest version is "2.5.3"
+[doctest] run with "--help" for options
+===============================================================================
+E:\kagami\tests\renderer\renderer_color_test.cpp(160):
+TEST SUITE: gpu-smoke
+TEST CASE:  scRGB: the test pattern reads back as nits / 80 within 0.5 %
+
+E:\kagami\tests\renderer\renderer_color_test.cpp(160): FATAL ERROR: test case CRASHED: SIGSEGV - Segmentation violation signal
+
+===============================================================================
+[doctest] test cases: 1 | 0 passed | 1 failed | 133 skipped
+[doctest] assertions: 0 | 0 passed | 0 failed |
+[doctest] Status: FAILURE!
+
+      Start 47: renderer.gpu.quality.sync
+ 9/16 Test #47: renderer.gpu.quality.sync ...............***Failed    0.77 sec
+[121743.512] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+[121743.748] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+[121743.880] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+[121744.095] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+[doctest] doctest version is "2.5.3"
+[doctest] run with "--help" for options
+===============================================================================
+E:\kagami\tests\renderer\renderer_blas_test.cpp(76):
+TEST CASE:  B4: compacted BLAS free memory and trace the same shadow
+
+E:\kagami\tests\renderer\renderer_blas_test.cpp(76): FATAL ERROR: test case CRASHED: SIGSEGV - Segmentation violation signal
+
+===============================================================================
+[doctest] test cases: 1 | 0 passed | 1 failed | 133 skipped
+[doctest] assertions: 0 | 0 passed | 0 failed |
+[doctest] Status: FAILURE!
+E:\kagami\tests\renderer\renderer_blas_test.cpp(76): FATAL ERROR: test case CRASHED: SIGABRT - Abort (abnormal termination) signal
+
+===============================================================================
+[doctest] test cases: 1 | 4294967295 passed | 2 failed | 133 skipped
+[doctest] assertions: 0 |          0 passed | 0 failed |
+[doctest] Status: FAILURE!
+
+      Start 49: assets.mirror0.cook
+10/16 Test #49: assets.mirror0.cook .....................   Passed    0.47 sec
+      Start 50: runtime.gpu.smoke.sync
+11/16 Test #50: runtime.gpu.smoke.sync ..................***Failed  1068.90 sec
+[121749.594] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+[121749.681] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+[121749.711] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+[121749.776] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+[doctest] doctest version is "2.5.3"
+[doctest] run with "--help" for options
+===============================================================================
+E:\kagami\tests\runtime\runtime_gpu_test.cpp(61):
+TEST SUITE: gpu-smoke
+TEST CASE:  Mirror-0 room loads, simulates and renders with motion and picks
+
+E:\kagami\tests\runtime\runtime_gpu_test.cpp(61): FATAL ERROR: test case CRASHED: SIGSEGV - Segmentation violation signal
+
+===============================================================================
+[doctest] test cases: 1 | 0 passed | 1 failed | 7 skipped
+[doctest] assertions: 1 | 1 passed | 0 failed |
+[doctest] Status: FAILURE!
+
+      Start 51: runtime.gpu.smoke.gpuav
+12/16 Test #51: runtime.gpu.smoke.gpuav .................***Failed    0.67 sec
+[122813.688] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+[122813.823] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation gpu-assisted
+[122813.856] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+[122813.924] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation gpu-assisted
+[doctest] doctest version is "2.5.3"
+[doctest] run with "--help" for options
+===============================================================================
+E:\kagami\tests\runtime\runtime_gpu_test.cpp(61):
+TEST SUITE: gpu-smoke
+TEST CASE:  Mirror-0 room loads, simulates and renders with motion and picks
+
+E:\kagami\tests\runtime\runtime_gpu_test.cpp(61): FATAL ERROR: test case CRASHED: SIGSEGV - Segmentation violation signal
+
+===============================================================================
+[doctest] test cases: 1 | 0 passed | 1 failed | 7 skipped
+[doctest] assertions: 1 | 1 passed | 0 failed |
+[doctest] Status: FAILURE!
+E:\kagami\tests\runtime\runtime_gpu_test.cpp(61): FATAL ERROR: test case CRASHED: SIGABRT - Abort (abnormal termination) signal
+
+===============================================================================
+[doctest] test cases: 1 | 4294967295 passed | 2 failed | 7 skipped
+[doctest] assertions: 2 |          2 passed | 0 failed |
+[doctest] Status: FAILURE!
+
+      Start 52: runtime.gpu.quality.sync
+13/16 Test #52: runtime.gpu.quality.sync ................***Failed  519.49 sec
+[122814.362] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+[122814.503] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+[122814.546] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+[122814.604] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+[doctest] doctest version is "2.5.3"
+[doctest] run with "--help" for options
+===============================================================================
+E:\kagami\tests\runtime\runtime_gpu_test.cpp(95):
+TEST CASE:  cooked models hot-reload at a frame boundary
+
+E:\kagami\tests\runtime\runtime_gpu_test.cpp(95): FATAL ERROR: test case CRASHED: SIGSEGV - Segmentation violation signal
+
+===============================================================================
+[doctest] test cases: 1 | 0 passed | 1 failed | 7 skipped
+[doctest] assertions: 1 | 1 passed | 0 failed |
+[doctest] Status: FAILURE!
+
+      Start 55: agent_mcp.gpu.smoke.sync
+14/16 Test #55: agent_mcp.gpu.smoke.sync ................***Failed  289.31 sec
+[123338.747] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+[123338.876] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+[123338.906] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+[123338.963] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+[doctest] doctest version is "2.5.3"
+[doctest] run with "--help" for options
+===============================================================================
+E:\kagami\tests\agent_mcp\mcp_gpu_test.cpp(49):
+TEST SUITE: gpu-smoke
+TEST CASE:  A6: rollback restores the hash; commit is captured and resets history
+
+E:\kagami\tests\agent_mcp\mcp_gpu_test.cpp(49): FATAL ERROR: test case CRASHED: SIGSEGV - Segmentation violation signal
+
+===============================================================================
+[doctest] test cases: 1 | 0 passed | 1 failed | 7 skipped
+[doctest] assertions: 1 | 1 passed | 0 failed |
+[doctest] Status: FAILURE!
+
+      Start 56: agent_mcp.gpu.smoke.gpuav
+15/16 Test #56: agent_mcp.gpu.smoke.gpuav ...............***Failed    0.73 sec
+[123623.125] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+[123623.263] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation gpu-assisted
+[123623.392] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+[123623.459] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation gpu-assisted
+[doctest] doctest version is "2.5.3"
+[doctest] run with "--help" for options
+===============================================================================
+E:\kagami\tests\agent_mcp\mcp_gpu_test.cpp(49):
+TEST SUITE: gpu-smoke
+TEST CASE:  A6: rollback restores the hash; commit is captured and resets history
+
+E:\kagami\tests\agent_mcp\mcp_gpu_test.cpp(49): FATAL ERROR: test case CRASHED: SIGSEGV - Segmentation violation signal
+
+===============================================================================
+[doctest] test cases: 1 | 0 passed | 1 failed | 7 skipped
+[doctest] assertions: 1 | 1 passed | 0 failed |
+[doctest] Status: FAILURE!
+E:\kagami\tests\agent_mcp\mcp_gpu_test.cpp(49): FATAL ERROR: test case CRASHED: SIGABRT - Abort (abnormal termination) signal
+
+===============================================================================
+[doctest] test cases: 1 | 4294967295 passed | 2 failed | 7 skipped
+[doctest] assertions: 2 |          2 passed | 0 failed |
+[doctest] Status: FAILURE!
+
+      Start 57: agent_mcp.gpu.quality.sync
+16/16 Test #57: agent_mcp.gpu.quality.sync ..............***Failed  151.44 sec
+[123623.858] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+[123623.992] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+[123624.022] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+[123624.088] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+[doctest] doctest version is "2.5.3"
+[doctest] run with "--help" for options
+===============================================================================
+E:\kagami\tests\agent_mcp\mcp_gate_gpu_test.cpp(55):
+TEST CASE:  Phase 6 gate: layout, over-exposure fix and rollback of a rejected edit
+
+E:\kagami\tests\agent_mcp\mcp_gate_gpu_test.cpp(55): FATAL ERROR: test case CRASHED: SIGSEGV - Segmentation violation signal
+
+===============================================================================
+[doctest] test cases: 1 | 0 passed | 1 failed | 7 skipped
+[doctest] assertions: 1 | 1 passed | 0 failed |
+[doctest] Status: FAILURE!
+
+
+6% tests passed, 15 tests failed out of 16
+
+Label Time Summary:
+gpu            = 2939.27 sec*proc (16 tests)
+gpu-quality    = 671.70 sec*proc (3 tests)
+gpu-smoke      = 2262.56 sec*proc (6 tests)
+
+Total Test time (real) = 2939.30 sec
+
+The following tests FAILED:
+	 39 - rhi.gpu.sync (Failed)                             gpu
+	 40 - rhi.gpu.gpuav (Failed)                            gpu
+	 41 - render_graph.gpu.sync (Failed)                    gpu
+	 42 - render_graph.gpu.sync.transfer_queue (Failed)     gpu
+	 43 - render_graph.gpu.gpuav (Failed)                   gpu
+	 44 - render_graph.gpu.gpuav.transfer_queue (Failed)    gpu
+	 45 - renderer.gpu.smoke.sync (Failed)                  gpu gpu-smoke
+	 46 - renderer.gpu.smoke.gpuav (Timeout)                gpu gpu-smoke
+	 47 - renderer.gpu.quality.sync (Failed)                gpu gpu-quality
+	 50 - runtime.gpu.smoke.sync (Failed)                   gpu gpu-smoke
+	 51 - runtime.gpu.smoke.gpuav (Failed)                  gpu gpu-smoke
+	 52 - runtime.gpu.quality.sync (Failed)                 gpu gpu-quality
+	 55 - agent_mcp.gpu.smoke.sync (Failed)                 gpu gpu-smoke
+	 56 - agent_mcp.gpu.smoke.gpuav (Failed)                gpu gpu-smoke
+	 57 - agent_mcp.gpu.quality.sync (Failed)               gpu gpu-quality
+Errors while running CTest

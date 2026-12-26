@@ -1,0 +1,77 @@
+Internal ctest changing into directory: E:/kagami/build/msvc-dev
+UpdateCTestConfiguration  from :E:/kagami/build/msvc-dev/DartConfiguration.tcl
+UpdateCTestConfiguration  from :E:/kagami/build/msvc-dev/DartConfiguration.tcl
+Test project E:/kagami/build/msvc-dev
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added setup test assets.mirror0.cook required by fixture mirror0_assets
+Added 1 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 49
+    Start 49: assets.mirror0.cook
+
+49: Test command: "C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" "-DPROBE=E:/kagami/build/msvc-dev/tests/kagami_renderer_gpu_tests.exe" "-DCOOKER=E:/kagami/build/msvc-dev/tools/kagami_cook.exe" "-DSOURCE=E:/kagami/assets/mirror0" "-DOUT=E:/kagami/build/msvc-dev/assets/mirror0" "-DSEARCH=E:/kagami/build/msvc-dev/_deps/kagami_sample_models" "-P" "E:/kagami/tests/support/cook_mirror0.cmake"
+49: Working Directory: E:/kagami/build/msvc-dev/tests
+49: Environment variables: 
+49:  VK_LOADER_LAYERS_DISABLE=~implicit~
+49:  VK_LOADER_DISABLE_DYNAMIC_LIBRARY_UNLOADING=1
+49:  MESA_SHADER_CACHE_DIR=E:/kagami/build/msvc-dev/mesa-shader-cache
+49: Test timeout computed to be: 10000000
+49: [124974.421] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+49: [124974.667] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation core
+49: [124974.800] info  cooked: 7 hit, 0 miss, 0 removed, 0 failed, 0 written
+1/2 Test #49: assets.mirror0.cook ..............   Passed    0.47 sec
+test 52
+    Start 52: runtime.gpu.quality.sync
+
+52: Test command: E:\kagami\build\msvc-dev\tests\kagami_runtime_gpu_tests.exe "--test-suite-exclude=gpu-smoke,gpu-perf"
+52: Working Directory: E:/kagami/build/msvc-dev/tests
+52: Environment variables: 
+52:  KAGAMI_TEST_VALIDATION=sync
+52:  VK_LOADER_LAYERS_DISABLE=~implicit~
+52:  VK_LOADER_DISABLE_DYNAMIC_LIBRARY_UNLOADING=1
+52:  MESA_SHADER_CACHE_DIR=E:/kagami/build/msvc-dev/mesa-shader-cache
+52: Test timeout computed to be: 1800
+52: [124974.882] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+52: [124975.072] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+52: [124975.116] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+52: [124975.296] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation synchronization
+52: [doctest] doctest version is "2.5.3"
+52: [doctest] run with "--help" for options
+52: ===============================================================================
+52: E:\kagami\tests\runtime\runtime_gpu_test.cpp(95):
+52: TEST CASE:  cooked models hot-reload at a frame boundary
+52: 
+52: E:\kagami\tests\runtime\runtime_gpu_test.cpp(95): FATAL ERROR: test case CRASHED: SIGSEGV - Segmentation violation signal
+52: 
+52: ===============================================================================
+52: [doctest] test cases: 1 | 0 passed | 1 failed | 7 skipped
+52: [doctest] assertions: 1 | 1 passed | 0 failed |
+52: [doctest] Status: FAILURE!
+52: E:\kagami\tests\runtime\runtime_gpu_test.cpp(95): FATAL ERROR: test case CRASHED: SIGABRT - Abort (abnormal termination) signal
+52: 
+52: ===============================================================================
+52: [doctest] test cases: 1 | 4294967295 passed | 2 failed | 7 skipped
+52: [doctest] assertions: 2 |          2 passed | 0 failed |
+52: [doctest] Status: FAILURE!
+2/2 Test #52: runtime.gpu.quality.sync .........***Failed    0.63 sec
+
+The following tests passed:
+	assets.mirror0.cook
+
+50% tests passed, 1 tests failed out of 2
+
+Label Time Summary:
+gpu            =   1.10 sec*proc (2 tests)
+gpu-quality    =   0.63 sec*proc (1 test)
+
+Total Test time (real) =   1.11 sec
+
+The following tests FAILED:
+	 52 - runtime.gpu.quality.sync (Failed)                 gpu gpu-quality
+Errors while running CTest
+Output from these tests are in: E:/kagami/build/msvc-dev/Testing/Temporary/LastTest.log
+Use "--rerun-failed --output-on-failure" to re-run the failed cases verbosely.
+

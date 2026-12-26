@@ -1,0 +1,54 @@
+Internal ctest changing into directory: E:/kagami/build/msvc-dev
+UpdateCTestConfiguration  from :E:/kagami/build/msvc-dev/DartConfiguration.tcl
+UpdateCTestConfiguration  from :E:/kagami/build/msvc-dev/DartConfiguration.tcl
+Test project E:/kagami/build/msvc-dev
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 46
+    Start 46: renderer.gpu.smoke.gpuav
+
+46: Test command: E:\kagami\build\msvc-dev\tests\kagami_renderer_gpu_tests.exe "--test-suite=gpu-smoke"
+46: Working Directory: E:/kagami/build/msvc-dev/tests
+46: Environment variables: 
+46:  KAGAMI_TEST_VALIDATION=gpuav
+46:  VK_LOADER_LAYERS_DISABLE=~implicit~
+46:  VK_LOADER_DISABLE_DYNAMIC_LIBRARY_UNLOADING=1
+46:  MESA_SHADER_CACHE_DIR=E:/kagami/build/msvc-dev/mesa-shader-cache
+46: Test timeout computed to be: 900
+46: [123829.767] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+46: [123829.993] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation gpu-assisted
+46: [123830.022] info  vulkan loader: Layer VK_LAYER_GAMEPP uses API version 1.3 which is older than the application specified API version of 1.4. May cause issues.
+46: [123830.236] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation gpu-assisted
+46: [doctest] doctest version is "2.5.3"
+46: [doctest] run with "--help" for options
+46: ===============================================================================
+46: E:\kagami\tests\renderer\renderer_color_test.cpp(160):
+46: TEST SUITE: gpu-smoke
+46: TEST CASE:  scRGB: the test pattern reads back as nits / 80 within 0.5 %
+46: 
+46: E:\kagami\tests\renderer\renderer_color_test.cpp(160): FATAL ERROR: test case CRASHED: SIGSEGV - Segmentation violation signal
+46: 
+46: ===============================================================================
+46: [doctest] test cases: 1 | 0 passed | 1 failed | 133 skipped
+46: [doctest] assertions: 0 | 0 passed | 0 failed |
+46: [doctest] Status: FAILURE!
+1/1 Test #46: renderer.gpu.smoke.gpuav .........***Timeout 900.18 sec
+
+0% tests passed, 1 tests failed out of 1
+
+Label Time Summary:
+gpu          = 900.18 sec*proc (1 test)
+gpu-smoke    = 900.18 sec*proc (1 test)
+
+Total Test time (real) = 900.19 sec
+
+The following tests FAILED:
+	 46 - renderer.gpu.smoke.gpuav (Timeout)                gpu gpu-smoke
+Errors while running CTest
+Output from these tests are in: E:/kagami/build/msvc-dev/Testing/Temporary/LastTest.log
+Use "--rerun-failed --output-on-failure" to re-run the failed cases verbosely.
+

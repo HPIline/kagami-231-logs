@@ -1,0 +1,15 @@
+rhi.gpu.sync : exit=
+rhi.gpu.gpuav : exit=
+render_graph.gpu.sync : exit=
+render_graph.gpu.sync.transfer_queue : exit=
+render_graph.gpu.gpuav : exit=
+render_graph.gpu.gpuav.transfer_queue : exit=
+renderer.gpu.smoke.sync : exit=
+renderer.gpu.smoke.gpuav : exit=
+renderer.gpu.quality.sync : exit=
+runtime.gpu.smoke.sync : exit=
+runtime.gpu.smoke.gpuav : RERUN_TIMEOUT_240s
+runtime.gpu.quality.sync : exit=
+agent_mcp.gpu.smoke.sync : RERUN_TIMEOUT_240s
+agent_mcp.gpu.smoke.gpuav : exit=
+agent_mcp.gpu.quality.sync : exit=

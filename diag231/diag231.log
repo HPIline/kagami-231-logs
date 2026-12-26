@@ -1,0 +1,150 @@
+=== diag231 mesh loose varying
+[doctest] doctest version is "2.5.3"
+[doctest] run with "--help" for options
+===============================================================================
+[doctest] test cases:  1 |  1 passed | 0 failed | 23 skipped
+[doctest] assertions: 11 | 11 passed | 0 failed |
+[doctest] Status: SUCCESS!
+[71283.752] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation off
+[71283.855] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation off
+
+exit 0
+=== diag231 mesh block varying
+[doctest] doctest version is "2.5.3"
+[doctest] run with "--help" for options
+===============================================================================
+[doctest] test cases:  1 |  1 passed | 0 failed | 23 skipped
+[doctest] assertions: 11 | 11 passed | 0 failed |
+[doctest] Status: SUCCESS!
+[71284.064] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation off
+[71284.164] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation off
+
+exit 0
+=== diag231 mesh loose plain
+[doctest] doctest version is "2.5.3"
+[doctest] run with "--help" for options
+===============================================================================
+[doctest] test cases:  1 |  1 passed | 0 failed | 23 skipped
+[doctest] assertions: 11 | 11 passed | 0 failed |
+[doctest] Status: SUCCESS!
+[71284.376] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation off
+[71284.477] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation off
+
+exit 0
+=== diag231 mesh block plain
+[doctest] doctest version is "2.5.3"
+[doctest] run with "--help" for options
+===============================================================================
+[doctest] test cases:  1 |  1 passed | 0 failed | 23 skipped
+[doctest] assertions: 11 | 11 passed | 0 failed |
+[doctest] Status: SUCCESS!
+[71284.687] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation off
+[71284.789] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation off
+
+exit 0
+=== compute RayQuery hits*, KAGAMI_DIAG_SHADER_WRITE=0
+[doctest] doctest version is "2.5.3"
+[doctest] run with "--help" for options
+===============================================================================
+G:\kagami\tests\rhi\rhi_rendering_gpu_test.cpp(135):
+TEST CASE:  compute RayQuery hits two batched BLASes before and after refits
+
+G:\kagami\tests\rhi\rhi_rendering_gpu_test.cpp(289): MESSAGE: diag231 KAGAMI_DIAG_SHADER_WRITE='0'
+
+G:\kagami\tests\rhi\rhi_rendering_gpu_test.cpp(298): MESSAGE: diag231 words: hit 0, miss 1024, stale 0, total 1024
+
+G:\kagami\tests\rhi\rhi_rendering_gpu_test.cpp(322): ERROR: CHECK( mismatches == 0 ) is NOT correct!
+  values: CHECK( 252 == 0 )
+
+G:\kagami\tests\rhi\rhi_rendering_gpu_test.cpp(323): ERROR: CHECK( hitCount > 128 ) is NOT correct!
+  values: CHECK( 0 >  128 )
+
+G:\kagami\tests\rhi\rhi_rendering_gpu_test.cpp(298): MESSAGE: diag231 words: hit 0, miss 1024, stale 0, total 1024
+
+G:\kagami\tests\rhi\rhi_rendering_gpu_test.cpp(322): ERROR: CHECK( mismatches == 0 ) is NOT correct!
+  values: CHECK( 250 == 0 )
+
+G:\kagami\tests\rhi\rhi_rendering_gpu_test.cpp(323): ERROR: CHECK( hitCount > 128 ) is NOT correct!
+  values: CHECK( 0 >  128 )
+
+===============================================================================
+[doctest] test cases:  1 | 0 passed | 1 failed | 23 skipped
+[doctest] assertions: 13 | 9 passed | 4 failed |
+[doctest] Status: FAILURE!
+[71285.000] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation off
+[71285.102] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation off
+
+exit 1
+=== a compacted BLAS*, KAGAMI_DIAG_SHADER_WRITE=0
+[doctest] doctest version is "2.5.3"
+[doctest] run with "--help" for options
+===============================================================================
+G:\kagami\tests\rhi\rhi_commands_gpu_test.cpp(299):
+TEST CASE:  a compacted BLAS traces exactly like its source
+
+G:\kagami\tests\rhi\rhi_commands_gpu_test.cpp(444): MESSAGE: BLAS storage 48064 B, compacted 27456 B
+
+G:\kagami\tests\rhi\rhi_commands_gpu_test.cpp(467): ERROR: CHECK( hitCount > (kGrid * kGrid) / 4 ) is NOT correct!
+  values: CHECK( 0 >  1024 )
+
+===============================================================================
+[doctest] test cases:  1 |  0 passed | 1 failed | 23 skipped
+[doctest] assertions: 11 | 10 passed | 1 failed |
+[doctest] Status: FAILURE!
+[71285.330] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation off
+[71285.429] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation off
+
+exit 1
+=== compute RayQuery hits*, KAGAMI_DIAG_SHADER_WRITE=1
+[doctest] doctest version is "2.5.3"
+[doctest] run with "--help" for options
+===============================================================================
+G:\kagami\tests\rhi\rhi_rendering_gpu_test.cpp(135):
+TEST CASE:  compute RayQuery hits two batched BLASes before and after refits
+
+G:\kagami\tests\rhi\rhi_rendering_gpu_test.cpp(289): MESSAGE: diag231 KAGAMI_DIAG_SHADER_WRITE='1'
+
+G:\kagami\tests\rhi\rhi_rendering_gpu_test.cpp(298): MESSAGE: diag231 words: hit 0, miss 1024, stale 0, total 1024
+
+G:\kagami\tests\rhi\rhi_rendering_gpu_test.cpp(322): ERROR: CHECK( mismatches == 0 ) is NOT correct!
+  values: CHECK( 252 == 0 )
+
+G:\kagami\tests\rhi\rhi_rendering_gpu_test.cpp(323): ERROR: CHECK( hitCount > 128 ) is NOT correct!
+  values: CHECK( 0 >  128 )
+
+G:\kagami\tests\rhi\rhi_rendering_gpu_test.cpp(298): MESSAGE: diag231 words: hit 0, miss 1024, stale 0, total 1024
+
+G:\kagami\tests\rhi\rhi_rendering_gpu_test.cpp(322): ERROR: CHECK( mismatches == 0 ) is NOT correct!
+  values: CHECK( 250 == 0 )
+
+G:\kagami\tests\rhi\rhi_rendering_gpu_test.cpp(323): ERROR: CHECK( hitCount > 128 ) is NOT correct!
+  values: CHECK( 0 >  128 )
+
+===============================================================================
+[doctest] test cases:  1 | 0 passed | 1 failed | 23 skipped
+[doctest] assertions: 13 | 9 passed | 4 failed |
+[doctest] Status: FAILURE!
+[71285.597] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation off
+[71285.697] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation off
+
+exit 1
+=== a compacted BLAS*, KAGAMI_DIAG_SHADER_WRITE=1
+[doctest] doctest version is "2.5.3"
+[doctest] run with "--help" for options
+===============================================================================
+G:\kagami\tests\rhi\rhi_commands_gpu_test.cpp(299):
+TEST CASE:  a compacted BLAS traces exactly like its source
+
+G:\kagami\tests\rhi\rhi_commands_gpu_test.cpp(444): MESSAGE: BLAS storage 48064 B, compacted 27456 B
+
+G:\kagami\tests\rhi\rhi_commands_gpu_test.cpp(467): ERROR: CHECK( hitCount > (kGrid * kGrid) / 4 ) is NOT correct!
+  values: CHECK( 0 >  1024 )
+
+===============================================================================
+[doctest] test cases:  1 |  0 passed | 1 failed | 23 skipped
+[doctest] assertions: 11 | 10 passed | 1 failed |
+[doctest] Status: FAILURE!
+[71285.918] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation off
+[71286.017] info  rhi: Intel(R) Arc(TM) B580 Graphics (Intel Corporation 101.9261), validation off
+
+exit 1
