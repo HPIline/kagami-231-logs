@@ -1,0 +1,54 @@
+=== Split (mesh_only.spv + frag_only.spv) with validation ===
+Mode: split | Validation: on
+Device: Intel(R) Arc(TM) B580 Graphics (vendor=0x8086 device=0xE20B api=1.4.364 driverVersion=0x0019642D)
+Calling vkCreateGraphicsPipelines...
+vkCreateGraphicsPipelines: VK_SUCCESS (validation issues: 0)
+EXIT: 0
+
+=== Combined (mesh_combined.spv) ===
+Mode: combined | Validation: off
+Device: Intel(R) Arc(TM) B580 Graphics (vendor=0x8086 device=0xE20B api=1.4.364 driverVersion=0x0019642D)
+Calling vkCreateGraphicsPipelines...
+EXIT: -1073741819
+
+=== cdb crash signature (combined) ===
+CommandLine: repro_mesh.exe --combined mesh_combined.spv
+Device: Intel(R) Arc(TM) B580 Graphics (vendor=0x8086 device=0xE20B api=1.4.364 driverVersion=0x0019642D)
+Calling vkCreateGraphicsPipelines...
+(8788.8278): Access violation - code c0000005 (first chance)
+igc_default64!OpenVulkanCompiler+0x135910:
+00007ff9`42104130 488b5018        mov     rdx,qword ptr [rax+18h] ds:00000000`00000018=????????????????
+0:000> cdb: Reading initial command '.lastevent; r; kb 15; q'
+Last event: 8788.8278: Access violation - code c0000005 (first chance)
+rax=0000000000000000 rbx=00007ff942645830 rcx=00000036dc12cb18
+rdx=00000036dc12c7f0 rsi=00000036dc12cb18 rdi=0000022c60231c00
+rip=00007ff942104130 rsp=00000036dc12c810 rbp=0000000000000000
+ r8=00007ff942645841  r9=0000000000000000 r10=00007ff942656a60
+r11=8101010101010100 r12=0000000000000001 r13=0000000000000000
+r14=00000036dc12c990 r15=0000000000000000
+iopl=0         nv up ei pl zr na po nc
+cs=0033  ss=002b  ds=002b  es=002b  fs=0053  gs=002b             efl=00010246
+igc_default64!OpenVulkanCompiler+0x135910:
+00007ff9`42104130 488b5018        mov     rdx,qword ptr [rax+18h] ds:00000000`00000018=????????????????
+RetAddr               : Args to Child                                                           : Call Site
+00007ff9`420fddaa     : 00000000`ffffffff 00000036`dc12caa0 00000000`00000000 00000000`ffffffff : igc_default64!OpenVulkanCompiler+0x135910
+00007ff9`42107594     : 00000036`dc12cb18 00000000`ffffffff 0000022c`604c1688 0000022c`601d0ab0 : igc_default64!OpenVulkanCompiler+0x12f58a
+00007ff9`421238d1     : 0000022c`605916c0 0000022c`60167940 0000022c`605916c0 00007ff9`40e7350f : igc_default64!OpenVulkanCompiler+0x138d74
+00007ff9`40e760c7     : 0000022c`601f0a20 0000022c`60231d00 00000000`00000000 0000022c`605916c0 : igc_default64!OpenVulkanCompiler+0x1550b1
+00007ff9`40e75950     : 0000022c`60202800 0000022c`603e0801 0000022c`60202800 0000022c`0000000e : igc_default64!getJITVersion+0x8702c7
+00007ff9`4200b4fe     : 0000022c`603a3080 00000036`dc12d080 00000000`00000000 00000000`00000000 : igc_default64!getJITVersion+0x86fb50
+00007ff9`42032c36     : 00000036`dc12d230 00000036`dc12d388 0000022c`603b88e0 00000000`000014f5 : igc_default64!OpenVulkanCompiler+0x3ccde
+00007ff9`41fe5e47     : 00000036`dc12da90 0000022c`603b88e0 0000022c`6018d500 0000022c`60390dc0 : igc_default64!OpenVulkanCompiler+0x64416
+00007ff9`41fed790     : 0000022c`60390dc0 00000036`dc12da90 00000036`dc12d5d9 00000036`dc12da90 : igc_default64!OpenVulkanCompiler+0x17627
+00007ff9`41fcd9a6     : 00000036`dc12da90 0000022c`60390dc0 00000000`0000007f 00000000`00000620 : igc_default64!OpenVulkanCompiler+0x1ef70
+00007ff9`41fcbd29     : 0000022c`583fc980 0000022c`583fc980 0000022c`583fc710 00007fff`f51509d2 : igc_default64!OpenOGLCompiler+0x27726
+00007fff`f564d1dc     : 0000022c`583fc700 0000022c`583fc700 0000c79c`8fc49829 00000036`dc12def0 : igc_default64!OpenOGLCompiler+0x25aa9
+00007fff`f564d0a7     : 00000000`00000000 0000022c`603b9750 0000022c`583fc88b 00000036`dc12dbd0 : igvk64!vk_icdNegotiateLoaderICDInterfaceVersion+0x153a1c
+00007fff`f50a4fe0     : 00000036`dc12def0 00000000`00000001 0000022c`51680000 00007ff9`52887013 : igvk64!vk_icdNegotiateLoaderICDInterfaceVersion+0x1538e7
+00007fff`f5be233f     : 0000022c`ffffffff 7f449e45`00000002 0000022c`583f6d08 00000036`dc12e7c0 : igvk64!DumpRegistryKeyDefinitions+0xc31f0
+00007fff`f51b16f5     : 0000022c`583f9700 00000036`dc12f080 00000000`00000000 00000000`00000000 : igvk64!ctlWaitForPropertyChange+0x36512f
+00007fff`f51b0a77     : 00000000`00000000 00000000`00000000 00000000`ffffffff 00000000`00000025 : igvk64!vkGetInstanceProcAddr+0x7ff95
+00007fff`f4fa0de2     : 00000036`dc12eb18 00000000`00000000 00000036`dc12ed00 00000000`00000000 : igvk64!vkGetInstanceProcAddr+0x7f317
+00007fff`f80b6337     : 00000036`00000000 00007ff7`00000000 0000022c`00000001 00000036`dc12f080 : igvk64+0xe0de2
+00007ff7`7c1e235d     : 00007ff7`7c20f858 00007ff7`7c222168 00007ff7`7c222168 00000036`dc12ebe8 : vulkan_1!vkResetEvent+0x648a7
+00007ff7`7c1ec81c     : 00000000`00000003 0000022c`51690f30 00000000`00000000 00000000`00000000 : repro_mesh+0x235d
