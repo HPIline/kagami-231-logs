@@ -1,0 +1,216 @@
+; SPIR-V
+; Version: 1.6
+; Generator: Khronos Slang Compiler; 0
+; Bound: 190
+; Schema: 0
+               OpCapability PhysicalStorageBufferAddresses
+               OpCapability Shader
+               OpExtension "SPV_KHR_physical_storage_buffer"
+         %97 = OpExtInstImport "GLSL.std.450"
+               OpMemoryModel PhysicalStorageBuffer64 GLSL450
+               OpEntryPoint GLCompute %main "main" %gParams %gl_GlobalInvocationID
+               OpExecutionMode %main LocalSize 64 1 1
+               OpSource Slang 1
+               OpName %Params_natural "Params_natural"
+               OpMemberName %Params_natural 0 "samples"
+               OpMemberName %Params_natural 1 "inputs"
+               OpMemberName %Params_natural 2 "count"
+               OpMemberName %Params_natural 3 "seed"
+               OpName %gParams "gParams"
+               OpName %ended "ended"
+               OpName %i "i"
+               OpName %acc "acc"
+               OpName %acc_0 "acc"
+               OpName %InputItem_natural "InputItem_natural"
+               OpMemberName %InputItem_natural 0 "value"
+               OpMemberName %InputItem_natural 1 "flags"
+               OpName %ended_0 "ended"
+               OpName %acc_1 "acc"
+               OpName %acc_2 "acc"
+               OpName %i_0 "i"
+               OpName %main "main"
+               OpName %Sample_natural "Sample_natural"
+               OpMemberName %Sample_natural 0 "energy"
+               OpMemberName %Sample_natural 1 "tag"
+               OpDecorate %gl_GlobalInvocationID BuiltIn GlobalInvocationId
+               OpDecorate %_ptr_PhysicalStorageBuffer_Sample_natural ArrayStride 16
+               OpDecorate %_ptr_PhysicalStorageBuffer_InputItem_natural ArrayStride 16
+               OpDecorate %Params_natural Block
+               OpMemberDecorate %Params_natural 0 Offset 0
+               OpMemberDecorate %Params_natural 1 Offset 8
+               OpMemberDecorate %Params_natural 2 Offset 16
+               OpMemberDecorate %Params_natural 3 Offset 20
+               OpMemberDecorate %InputItem_natural 0 Offset 0
+               OpMemberDecorate %InputItem_natural 1 Offset 12
+               OpDecorate %_ptr_PhysicalStorageBuffer_v3float ArrayStride 12
+               OpDecorate %_ptr_PhysicalStorageBuffer_uint ArrayStride 4
+               OpMemberDecorate %Sample_natural 0 Offset 0
+               OpMemberDecorate %Sample_natural 1 Offset 12
+       %void = OpTypeVoid
+          %3 = OpTypeFunction %void
+      %float = OpTypeFloat 32
+    %v3float = OpTypeVector %float 3
+       %uint = OpTypeInt 32 0
+     %v3uint = OpTypeVector %uint 3
+%_ptr_Input_v3uint = OpTypePointer Input %v3uint
+     %uint_8 = OpConstant %uint 8
+   %uint_512 = OpConstant %uint 512
+               OpTypeForwardPointer %_ptr_PhysicalStorageBuffer_Sample_natural PhysicalStorageBuffer
+               OpTypeForwardPointer %_ptr_PhysicalStorageBuffer_InputItem_natural PhysicalStorageBuffer
+%Params_natural = OpTypeStruct %_ptr_PhysicalStorageBuffer_Sample_natural %_ptr_PhysicalStorageBuffer_InputItem_natural %uint %uint
+%_ptr_PushConstant_Params_natural = OpTypePointer PushConstant %Params_natural
+        %int = OpTypeInt 32 1
+      %int_3 = OpConstant %int 3
+%_ptr_PushConstant_uint = OpTypePointer PushConstant %uint
+       %bool = OpTypeBool
+     %uint_0 = OpConstant %uint 0
+    %float_1 = OpConstant %float 1
+         %61 = OpConstantComposite %v3float %float_1 %float_1 %float_1
+      %int_0 = OpConstant %int 0
+%_ptr_Function_v3float = OpTypePointer Function %v3float
+    %float_0 = OpConstant %float 0
+         %68 = OpConstantComposite %v3float %float_0 %float_0 %float_0
+      %int_1 = OpConstant %int 1
+%_ptr_Function_uint = OpTypePointer Function %uint
+     %uint_1 = OpConstant %uint 1
+%_ptr_PushConstant_44 = OpTypePointer PushConstant %_ptr_PhysicalStorageBuffer_InputItem_natural
+      %int_2 = OpConstant %int 2
+%InputItem_natural = OpTypeStruct %v3float %uint
+%_ptr_PushConstant_42 = OpTypePointer PushConstant %_ptr_PhysicalStorageBuffer_Sample_natural
+%_ptr_PhysicalStorageBuffer_v3float = OpTypePointer PhysicalStorageBuffer %v3float
+%_ptr_PhysicalStorageBuffer_uint = OpTypePointer PhysicalStorageBuffer %uint
+     %uint_2 = OpConstant %uint 2
+      %int_8 = OpConstant %int 8
+%Sample_natural = OpTypeStruct %v3float %uint
+%_ptr_PhysicalStorageBuffer_Sample_natural = OpTypePointer PhysicalStorageBuffer %Sample_natural
+%_ptr_PhysicalStorageBuffer_InputItem_natural = OpTypePointer PhysicalStorageBuffer %InputItem_natural
+%gl_GlobalInvocationID = OpVariable %_ptr_Input_v3uint Input
+    %gParams = OpVariable %_ptr_PushConstant_Params_natural PushConstant
+       %main = OpFunction %void None %3
+          %4 = OpLabel
+        %179 = OpVariable %_ptr_Function_v3float Function
+        %169 = OpVariable %_ptr_Function_uint Function
+        %168 = OpVariable %_ptr_Function_v3float Function
+         %32 = OpLoad %v3uint %gl_GlobalInvocationID
+         %35 = OpCompositeExtract %uint %32 0
+         %36 = OpIMul %uint %35 %uint_8
+         %38 = OpIAdd %uint %uint_512 %36
+         %50 = OpAccessChain %_ptr_PushConstant_uint %gParams %int_3
+         %51 = OpLoad %uint %50
+         %53 = OpIEqual %bool %51 %uint_0
+               OpBranch %14
+         %14 = OpLabel
+      %ended = OpPhi %bool %ended_0 %28 %53 %4
+          %i = OpPhi %uint %i_0 %28 %uint_0 %4
+        %acc = OpPhi %v3float %acc_2 %28 %61 %4
+               OpLoopMerge %30 %28 None
+               OpBranch %15
+         %15 = OpLabel
+               OpBranch %16
+         %16 = OpLabel
+               OpSelectionMerge %26 None
+               OpSwitch %int_0 %17
+         %17 = OpLabel
+         %63 = OpULessThan %bool %i %uint_8
+               OpSelectionMerge %18 None
+               OpBranchConditional %63 %18 %29
+         %18 = OpLabel
+               OpStore %168 %68
+               OpStore %169 %uint_0
+               OpSelectionMerge %21 None
+               OpBranchConditional %ended %19 %20
+         %19 = OpLabel
+         %76 = OpConvertUToF %float %i
+         %77 = OpLoad %v3uint %gl_GlobalInvocationID
+         %78 = OpCompositeExtract %uint %77 0
+         %79 = OpConvertUToF %float %78
+         %80 = OpCompositeConstruct %v3float %76 %79 %float_1
+               OpStore %169 %uint_1
+               OpBranch %21
+         %20 = OpLabel
+               OpBranch %21
+         %21 = OpLabel
+      %acc_0 = OpPhi %v3float %acc %20 %80 %19
+         %87 = OpAccessChain %_ptr_PushConstant_44 %gParams %int_1
+         %88 = OpLoad %v3uint %gl_GlobalInvocationID
+         %89 = OpCompositeExtract %uint %88 0
+         %90 = OpIAdd %uint %89 %i
+         %91 = OpLoad %uint %50
+         %92 = OpIAdd %uint %90 %91
+         %94 = OpAccessChain %_ptr_PushConstant_uint %gParams %int_2
+         %95 = OpLoad %uint %94
+         %96 = OpExtInst %uint %97 UMax %95 %uint_1
+         %98 = OpUMod %uint %92 %96
+         %99 = OpLoad %_ptr_PhysicalStorageBuffer_InputItem_natural %87
+        %100 = OpPtrAccessChain %_ptr_PhysicalStorageBuffer_InputItem_natural %99 %98
+        %186 = OpAccessChain %_ptr_PhysicalStorageBuffer_v3float %100 %uint_0
+        %187 = OpLoad %v3float %186 Aligned 4
+        %188 = OpAccessChain %_ptr_PhysicalStorageBuffer_uint %100 %uint_1
+        %189 = OpLoad %uint %188 Aligned 4
+               OpStore %179 %187
+    %ended_0 = OpIEqual %bool %189 %uint_0
+               OpSelectionMerge %23 None
+               OpBranchConditional %ended_0 %22 %23
+         %22 = OpLabel
+        %108 = OpAccessChain %_ptr_PushConstant_42 %gParams %int_0
+        %109 = OpIAdd %uint %38 %i
+        %110 = OpLoad %_ptr_PhysicalStorageBuffer_Sample_natural %108
+        %111 = OpPtrAccessChain %_ptr_PhysicalStorageBuffer_Sample_natural %110 %109
+        %171 = OpLoad %uint %169
+        %170 = OpLoad %v3float %168
+        %115 = OpAccessChain %_ptr_PhysicalStorageBuffer_v3float %111 %int_0
+               OpStore %115 %170 Aligned 4
+        %119 = OpAccessChain %_ptr_PhysicalStorageBuffer_uint %111 %int_1
+               OpStore %119 %171 Aligned 4
+               OpBranch %26
+         %23 = OpLabel
+        %122 = OpBitwiseAnd %uint %189 %uint_2
+        %124 = OpINotEqual %bool %122 %uint_0
+               OpSelectionMerge %25 None
+               OpBranchConditional %124 %24 %25
+         %24 = OpLabel
+        %127 = OpLoad %v3float %179
+      %acc_1 = OpFMul %v3float %acc_0 %127
+        %129 = OpAccessChain %_ptr_PushConstant_42 %gParams %int_0
+        %130 = OpIAdd %uint %38 %i
+        %131 = OpLoad %_ptr_PhysicalStorageBuffer_Sample_natural %129
+        %132 = OpPtrAccessChain %_ptr_PhysicalStorageBuffer_Sample_natural %131 %130
+        %174 = OpLoad %uint %169
+        %173 = OpLoad %v3float %168
+        %135 = OpAccessChain %_ptr_PhysicalStorageBuffer_v3float %132 %int_0
+               OpStore %135 %173 Aligned 4
+        %138 = OpAccessChain %_ptr_PhysicalStorageBuffer_uint %132 %int_1
+               OpStore %138 %174 Aligned 4
+               OpBranch %26
+         %25 = OpLabel
+        %142 = OpLoad %v3float %179
+        %143 = OpFMul %v3float %acc_0 %142
+               OpStore %168 %143
+        %145 = OpShiftLeftLogical %uint %i %int_8
+        %147 = OpLoad %uint %169
+        %148 = OpBitwiseOr %uint %147 %145
+               OpStore %169 %148
+        %150 = OpAccessChain %_ptr_PushConstant_42 %gParams %int_0
+        %151 = OpIAdd %uint %38 %i
+        %152 = OpLoad %_ptr_PhysicalStorageBuffer_Sample_natural %150
+        %153 = OpPtrAccessChain %_ptr_PhysicalStorageBuffer_Sample_natural %152 %151
+        %156 = OpAccessChain %_ptr_PhysicalStorageBuffer_v3float %153 %int_0
+               OpStore %156 %143 Aligned 4
+        %159 = OpAccessChain %_ptr_PhysicalStorageBuffer_uint %153 %int_1
+               OpStore %159 %148 Aligned 4
+        %161 = OpFAdd %v3float %acc_0 %142
+        %162 = OpExtInst %v3float %97 Normalize %161
+               OpBranch %26
+         %26 = OpLabel
+      %acc_2 = OpPhi %v3float %162 %25 %acc_1 %24 %acc_0 %22
+               OpBranch %27
+         %27 = OpLabel
+        %i_0 = OpIAdd %uint %i %uint_1
+               OpBranch %28
+         %28 = OpLabel
+               OpBranch %14
+         %29 = OpLabel
+               OpBranch %30
+         %30 = OpLabel
+               OpReturn
+               OpFunctionEnd
