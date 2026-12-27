@@ -1,0 +1,39 @@
+=== Standard descriptor array (flags=0) (validation on) ===
+Mode: uab=0 pb=0 | Validation: on
+Device: Intel(R) Arc(TM) B580 Graphics (vendor=0x8086 device=0xE20B api=1.4.364 driverVersion=0x0019642D)
+slot[0]       = 1 (HIT)
+slot[1]       = 1 (HIT)
+slot[2]       = 1 (HIT)
+deviceAddress = 1 (HIT)
+Validation issues: 0
+EXIT: 0
+
+=== PARTIALLY_BOUND only (validation on) ===
+Mode: uab=0 pb=1 | Validation: on
+Device: Intel(R) Arc(TM) B580 Graphics (vendor=0x8086 device=0xE20B api=1.4.364 driverVersion=0x0019642D)
+slot[0]       = 1 (HIT)
+slot[1]       = 1 (HIT)
+slot[2]       = 1 (HIT)
+deviceAddress = 1 (HIT)
+Validation issues: 0
+EXIT: 0
+
+=== UPDATE_AFTER_BIND only (validation on) ===
+Mode: uab=1 pb=0 | Validation: on
+Device: Intel(R) Arc(TM) B580 Graphics (vendor=0x8086 device=0xE20B api=1.4.364 driverVersion=0x0019642D)
+slot[0]       = 1 (HIT)
+slot[1]       = 0 (MISS)
+slot[2]       = 0 (MISS)
+deviceAddress = 1 (HIT)
+Validation issues: 0
+EXIT: 1
+
+=== UPDATE_AFTER_BIND | PARTIALLY_BOUND (validation on) ===
+Mode: uab=1 pb=1 | Validation: on
+Device: Intel(R) Arc(TM) B580 Graphics (vendor=0x8086 device=0xE20B api=1.4.364 driverVersion=0x0019642D)
+slot[0]       = 1 (HIT)
+slot[1]       = 0 (MISS)
+slot[2]       = 0 (MISS)
+deviceAddress = 1 (HIT)
+Validation issues: 0
+EXIT: 1
