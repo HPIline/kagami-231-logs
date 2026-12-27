@@ -1,0 +1,24 @@
+=== Test 4A: Safe readback (dynamic vs constant pyramid[0..2] at offset 68) with validation ===
+Shader: pc_array_readback.spv | Validation: on
+Device: Intel(R) Arc(TM) B580 Graphics (vendor=0x8086 device=0xE20B api=1.4.364 driverVersion=0x0019642D)
+Submitting dispatch...
+vkQueueSubmit: 0 | vkWaitForFences: 0 (VK_SUCCESS) | Validation issues: 0
+readback[0..2] = [0xCAFEBABE, 0xCAFEBABE, 0xCAFEBABE]
+readback[3..5] = [0x00000001, 0x00000002, 0x00000003]
+EXIT: 0
+
+=== Control (constant-indexed pyramid[0..2] at offset 68, bindless sampling) with validation ===
+Shader: pc_array_pass.spv | Validation: on
+Device: Intel(R) Arc(TM) B580 Graphics (vendor=0x8086 device=0xE20B api=1.4.364 driverVersion=0x0019642D)
+Submitting dispatch...
+vkQueueSubmit: 0 | vkWaitForFences: 0 (VK_SUCCESS) | Validation issues: 0
+readback[0..2] = [0x3CCCC000, 0x3D4CC000, 0x3D999000]
+readback[3..5] = [0x00000001, 0x00000002, 0x00000003]
+EXIT: 0
+
+=== Buggy (dynamic OpAccessChain into pyramid[uint(i)] at offset 68, bindless sampling) with validation ===
+Shader: pc_array_fail.spv | Validation: on
+Device: Intel(R) Arc(TM) B580 Graphics (vendor=0x8086 device=0xE20B api=1.4.364 driverVersion=0x0019642D)
+Submitting dispatch...
+vkQueueSubmit: 0 | vkWaitForFences: -4 (VK_ERROR_DEVICE_LOST) | Validation issues: 0
+EXIT: 1
