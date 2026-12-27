@@ -1,0 +1,55 @@
+=== Pass (direct push-constant indexing) with validation ===
+Shader: chained_ptr_pass.spv | Entry: main | Validation: on
+Device: Intel(R) Arc(TM) B580 Graphics (vendor=0x8086 device=0xE20B api=1.4.364 driverVersion=0x0019642D)
+Calling vkCreateComputePipelines...
+vkCreateComputePipelines: VK_SUCCESS (validation issues: 0)
+EXIT: 0
+
+=== Crash (chained OpPtrAccessChain across loop) ===
+Shader: chained_ptr_crash.spv | Entry: main | Validation: off
+Device: Intel(R) Arc(TM) B580 Graphics (vendor=0x8086 device=0xE20B api=1.4.364 driverVersion=0x0019642D)
+Calling vkCreateComputePipelines...
+EXIT: -1073741819
+
+=== cdb crash signature ===
+CommandLine: repro_compute_compile.exe chained_ptr_crash.spv main
+Shader: chained_ptr_crash.spv | Entry: main | Validation: off
+Device: Intel(R) Arc(TM) B580 Graphics (vendor=0x8086 device=0xE20B api=1.4.364 driverVersion=0x0019642D)
+Calling vkCreateComputePipelines...
+(436c.23cc): Access violation - code c0000005 (first chance)
+igc_default64!getJITVersion+0x8428e0:
+00007ff9`40e486e0 488910          mov     qword ptr [rax],rdx ds:00000000`00000000=????????????????
+0:000> cdb: Reading initial command '.lastevent; r; kb 15; q'
+Last event: 436c.23cc: Access violation - code c0000005 (first chance)
+rax=0000000000000000 rbx=0000000000000000 rcx=00000299d0711820
+rdx=0000000000000000 rsi=000000a15b7adbe0 rdi=00000299d0711820
+rip=00007ff940e486e0 rsp=000000a15b7adb70 rbp=0000000000000000
+ r8=00000299d0711838  r9=0000000000000000 r10=00000299d0710000
+r11=000000000000003f r12=0000000000000000 r13=00000299d04ca328
+r14=0000000000000000 r15=00000299d0230e20
+iopl=0         nv up ei pl nz na pe nc
+cs=0033  ss=002b  ds=002b  es=002b  fs=0053  gs=002b             efl=00010202
+igc_default64!getJITVersion+0x8428e0:
+00007ff9`40e486e0 488910          mov     qword ptr [rax],rdx ds:00000000`00000000=????????????????
+RetAddr               : Args to Child                                                           : Call Site
+00007ff9`420a898d     : 00000299`d04dac30 000000a1`5b7adce0 00000299`d01677c0 00000000`00000000 : igc_default64!getJITVersion+0x8428e0
+00007ff9`40e75c48     : 00000299`d0592058 000000a1`5b7adce0 00000299`d0230e20 00000000`00000000 : igc_default64!OpenVulkanCompiler+0xda16d
+00007ff9`40e75e93     : 00000299`d0230e00 00000299`d04ca360 00000299`d0230e00 0000cb5a`62f66e00 : igc_default64!getJITVersion+0x86fe48
+00007ff9`40e760c7     : 00000000`00000001 00000000`00000000 000000a1`5b7ade39 00000299`d0241280 : igc_default64!getJITVersion+0x870093
+00007ff9`40e75950     : 00000299`d0212800 00000299`d03e1c00 00000299`d0212800 00000299`00000008 : igc_default64!getJITVersion+0x8702c7
+00007ff9`4200b4fe     : 00000299`d03a1880 000000a1`5b7adfe0 00000299`d018d801 00000299`d018d801 : igc_default64!getJITVersion+0x86fb50
+00007ff9`42033006     : 000000a1`5b7ae190 000000a1`5b7ae2e8 00000299`d018d800 00000299`d01e0860 : igc_default64!OpenVulkanCompiler+0x3ccde
+00007ff9`41fe5d07     : 00000299`d03a1880 00000299`d018d800 00000299`d01e0858 00007ff9`41a399ce : igc_default64!OpenVulkanCompiler+0x647e6
+00007ff9`41fed3ea     : 00000299`d018d800 000000a1`5b7ae660 00000299`c870fec6 00007ff9`420096c2 : igc_default64!OpenVulkanCompiler+0x174e7
+00007ff9`41fcdea8     : 000000a1`5b7aec60 00000299`cf3ce0a8 00000299`ccd5b400 00007fff`f50a61c6 : igc_default64!OpenVulkanCompiler+0x1ebca
+00007ff9`41fcbc19     : 00000000`00000000 00000299`cf54e418 000000a1`5b7ae940 00000299`cf3ce0a8 : igc_default64!OpenOGLCompiler+0x27c28
+00007fff`f5ac0a80     : 00000299`cf3e1bf8 000000a1`5b7ae8f8 000000a1`5b7ae940 00007fff`f50a6acc : igc_default64!OpenOGLCompiler+0x25999
+00007fff`f5be2d6f     : 000000a1`5b7ae940 00000000`00000000 00000000`00000000 00000299`cf54e410 : igvk64!ctlWaitForPropertyChange+0x243870
+00007fff`f5be1505     : 00000299`cf3ce078 f49f533f`f9531d17 00000000`00000000 00000000`00000000 : igvk64!ctlWaitForPropertyChange+0x365b5f
+00007fff`f5bcbfe4     : 00000299`cf54e440 00000299`cf54e418 00000299`cf3ce078 00000000`00000000 : igvk64!ctlWaitForPropertyChange+0x3642f5
+00007fff`f5b7d1d6     : 00000299`cf54e418 00000000`00000000 00000299`cf54e418 00000000`00000024 : igvk64!ctlWaitForPropertyChange+0x34edd4
+00007fff`f5c014fc     : 000000a1`5b7aef68 00000000`00000000 000000a1`5b7af100 00000000`00000000 : igvk64!ctlWaitForPropertyChange+0x2fffc6
+00007ff8`002f5f27     : 000000a1`00000000 00007ff6`00000000 00000299`00000001 000000a1`5b7af340 : igvk64!ctlWaitForPropertyChange+0x3842ec
+00007ff6`57641d2f     : 00007ff6`5766f720 00007ff6`57682168 00007ff6`57682168 000000a1`5b7af038 : vulkan_1!vkResetEvent+0x64497
+00007ff6`5764c16c     : 00000000`00000003 00000299`c870fe00 00000000`00000000 00000000`00000000 : repro_compute_compile+0x1d2f
+00007ff9`5109dda7     : 00000000`00000000 00000000`00000000 00000000`00000000 00000000`00000000 : repro_compute_compile+0xc16c
